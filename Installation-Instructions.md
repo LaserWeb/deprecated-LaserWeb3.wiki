@@ -6,7 +6,7 @@ Procedure courtesy of @fuininthefalls (Anthony Bolgar)
 
 On Windows 7 and above, please use the following instructions. We are assuming from a vanilla Windows installation so your mileage may vary depending on things you already have installed. If you find conflicts, please let us know via a GitHub Issue
 
-Prerequisites:
+###Prerequisites:
 
 1. Download and install Node.js version Node LTS from https://nodejs.org/en/download/
 2. Install Google Chrome if not already installed
@@ -14,7 +14,7 @@ Prerequisites:
 4.  Upgrade your Smoothie based controller to the latest Edge build of the firmware.  This is NB - LaserWeb3 wont work with old builds.
 5.  Uninstall old versions of node.js (version 0.12 etc) - we are going to need a clean install of Node 4 LTS
 
-LaserWeb install instructions:
+###LaserWeb install instructions:
 
 1.  Start a windows command prompt by typing "cmd" in windows search (do not type the quotes)
 2.  Type:  cd \
@@ -26,7 +26,7 @@ LaserWeb install instructions:
 
 The software is now installed.
 
-To start the software:
+###To start the software:
 
 1.	Start a windows command prompt by typing "cmd" in windows search (do not type the quotes) 
 2.	In the command prompt window type "cd \laserweb3" at the command prompt (do not type the quotes)
