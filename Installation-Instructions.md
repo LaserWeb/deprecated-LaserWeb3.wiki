@@ -15,8 +15,9 @@ Prerequisites:
 LaserWeb install instructions:
 
 	1.  Start a windows command prompt by typing "cmd" in windows search (do not type the quotes)
+
 	2   Type "git clone https://github.com/openhardwarecoza/LaserWeb3.git" (do not type the quotes)
-	3.  Type "cd LaserWeb" (do not type the quotes)
+	3.  Type "cd LaserWeb3" (do not type the quotes)
 	4.  Type "npm install" (do not type the quotes)
         5.  Optionally: Enter npm install serialport@4.0.0beta3 (I am running on 4.0.0Beta3 and it seems much more stable than the old v2.0.0) 
 
@@ -26,7 +27,7 @@ The software is now installed.
 To start the software:
 
     1.	Start a windows command prompt by typing "cmd" in windows search (do not type the quotes) 
-    2.	In the command prompt window type "cd\laserweb" at the command prompt (do not type the quotes)
+    2.	In the command prompt window type "cd\laserweb3" at the command prompt (do not type the quotes)
     3.	In the command prompt window type "node server" at the command prompt (do not type the quotes)
     4.	Start the google Chrome web browser (software is only tested to work with Chrome)
     5.	At the top of the Chrome window type "localhost:8000" in the web address bar (do not type the quotes)
