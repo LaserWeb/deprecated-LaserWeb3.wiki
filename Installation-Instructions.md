@@ -79,4 +79,4 @@ Old instrucions was https://github.com/openhardwarecoza/LaserWeb/wiki/Installati
 
 ## Update to the current build
 
-While on windows cmd or Apple / Lunix Terminal in the Laserweb3 directory type "git pull" (do not type the quotes) to get you version updated.
+While on Windows CMD or Apple / Linux Terminal in the Laserweb3 directory type "git pull" (do not type the quotes) to get your version updated.
