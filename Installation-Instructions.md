@@ -16,23 +16,23 @@ On Windows 7 and above, please use the following instructions. We are assuming f
 
 ###LaserWeb install instructions:
 
-1.  Start a windows command prompt by typing "cmd" in windows search (do not type the quotes)
+1.  Start a windows command prompt by typing "cmd" in windows search 
 2.  Type:  cd \
-3.  Type "git clone https://github.com/openhardwarecoza/LaserWeb3.git" (do not type the quotes)
-4.  Type "cd LaserWeb3" (do not type the quotes)
-5.  Type "npm install" (do not type the quotes)
-6.  Optionally: Enter npm install serialport@4.0.0-beta3 (I am running on 4.0.0Beta3 and it seems much more stable than the old v2.0.0) 
+3.  Type "git clone https://github.com/openhardwarecoza/LaserWeb3.git" 
+4.  Type "cd LaserWeb3" 
+5.  Type "npm install" (note we test on SerialPort v3.1.2 - if you have issues make sure that you use the same
+
 
 
 The software is now installed.
 
 ###To start the software:
 
-1.	Start a windows command prompt by typing "cmd" in windows search (do not type the quotes) 
-2.	In the command prompt window type "cd \laserweb3" at the command prompt (do not type the quotes)
-3.	In the command prompt window type "node server.js" at the command prompt (do not type the quotes)
-4.	Start the google Chrome web browser (software is only tested to work with Chrome)
-5.	At the top of the Chrome window type "localhost:8000" in the web address bar (do not type the quotes)
+1.	Start a windows command prompt by typing "cmd" in windows search 
+2.	In the command prompt window type "cd \laserweb3" at the command prompt 
+3.	In the command prompt window type "node server-smoothie.js" OR "node server-marlin.js" OR "node server-grbl.js" (Depending on the firmware you intend using) (Note Grbl and Marlin is WIP)
+4.	Start Google Chrome 
+5.	At the top of the Chrome window type "localhost:8000" in the web address bar 
 
 You should now see the software in the Chrome browser window.
 
@@ -60,7 +60,6 @@ Old instrucions was https://github.com/openhardwarecoza/LaserWeb/wiki/Installati
 3.  Type "git clone https://github.com/openhardwarecoza/LaserWeb3.git" (do not type the quotes)
 4.  Type "cd LaserWeb3" (do not type the quotes)
 5.  Type "npm install" (do not type the quotes) - you'll get an error about node serialport. ignore that
-6.  Enter "npm install serialport@4.0.0-beta3" (I am running on 4.0.0Beta3 and it seems much more stable than the old v2.0.0)
 
 The software is now installed.
 
