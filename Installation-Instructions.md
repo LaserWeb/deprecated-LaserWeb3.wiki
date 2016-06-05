@@ -59,8 +59,8 @@ Old instrucions was https://github.com/openhardwarecoza/LaserWeb/wiki/Installati
 2.  At this point you will be on root of your user profile, its recommended to install Laserweb here
 3.  Type "git clone https://github.com/openhardwarecoza/LaserWeb3.git" (do not type the quotes)
 4.  Type "cd LaserWeb3" (do not type the quotes)
-5.  Type "npm install" (do not type the quotes)
-6.  Optionally: Enter npm install serialport@4.0.0-beta3 (I am running on 4.0.0Beta3 and it seems much more stable than the old v2.0.0)
+5.  Type "npm install" (do not type the quotes) - you'll get an error about node serialport. ignore that
+6.  Enter "npm install serialport@4.0.0-beta3" (I am running on 4.0.0Beta3 and it seems much more stable than the old v2.0.0)
 
 The software is now installed.
 
@@ -68,7 +68,7 @@ The software is now installed.
 
 1.	Open Terminal app 
 2.	In the command prompt window type "cd \laserweb3" at the command prompt (do not type the quotes)
-3.	In the command prompt window type "node server.js" at the command prompt (do not type the quotes)
+3.	In the command prompt window type "node server-smoothie.js"  OR  "node server-grbl.js"  OR  "node server-marlin.js" at the command prompt (do not type the quotes)  (Pick which firmware you are running) (At the time of writing, Marlin and Grbl is WIP)
 4.	Start the google Chrome web browser (software is only tested to work with Chrome)
 5.	At the top of the Chrome window type "localhost:8000" in the web address bar (do not type the quotes)
 
