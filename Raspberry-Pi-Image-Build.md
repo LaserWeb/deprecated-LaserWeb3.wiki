@@ -1,0 +1,28 @@
+Start from a clean Rasbian image, on a Raspberry Pi 3
+
+1.  Install Node version 4.x
+
+wget https://nodejs.org/dist/v4.4.5/node-v4.4.5-linux-armv6l.tar.gz
+tar -xvf node-v4.4.5-linux-armv6l.tar.gz
+cd node-v4.4.5-linux-armv6l
+sudo cp -R * /usr/local/
+
+2.  Confirm you have the correct Node version
+npm -v
+2.15.5
+node -v
+v4.4.5
+
+3.  Install/update git
+sudo apt-get update
+sudo apt-get install git
+
+4.  Download LaserWeb3
+cd /home/pi
+git clone https://github.com/openhardwarecoza/LaserWeb3.git
+cd LaserWeb3
+npm install
+
+
+
+
