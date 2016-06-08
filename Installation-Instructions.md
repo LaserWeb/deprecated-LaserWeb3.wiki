@@ -36,22 +36,18 @@ Note: Node.js will ask you to grant it access the first time you run the server
 
 You should now see the software in the Chrome browser window.
 
+
 #####Create a bat / cmd file on windows to update and run the server and open Chrome with LaserWeb ( thanks Maxime Favre )
 1. Open Notepad
 2. Copy the following but change directory and server type
 CD \
-CD \laserweb3
+CD \laserweb3 ( or the complete path to you Laserweb folder )
 git pull
 start node server-smoothie.js
 start C:\"your location here"\chrome.exe --app="http://localhost:8000/"
 3. Save as type the name you want to call this file ( example LW3.cmd ) and select at the bottom "all files" then save
 4. Just double click the file on the saved location
 
-
-## Ubuntu
-
-Outdated, please help us with updated procedures
-Old instrucions was https://github.com/openhardwarecoza/LaserWeb/wiki/Installation
 
 ## Mac
 
@@ -83,6 +79,26 @@ The software is now installed.
 5.	At the top of the Chrome window type "localhost:8000" in the web address bar (do not type the quotes)
 
 You should now see the software in the Chrome browser window.
+
+#####Create a script file on OSX ( should work on Linux ) to update and run the server and open Chrome with LaserWeb
+1. Open TextEdit
+2. Copy the following but change directory and server type
+cd laserweb3 ( or the complete path to you Laserweb folder )
+git pull
+start node server-smoothie
+google-chrome http://localhost:8000
+3. Save the file to your preferred location, choose a cool name
+4. Remove the .txt extension from the file
+5. open terminal an make the file executable by typing "chmod 744 yourfilename" ( you need to be in the same folder )
+6. Double click to run Laserweb3
+
+
+## Ubuntu
+
+Outdated, please help us with updated procedures
+Old instrucions was https://github.com/openhardwarecoza/LaserWeb/wiki/Installation
+
+
 ## Vagrant, Docker, etc
 
 Outdated, please help us with updated procedures
