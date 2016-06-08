@@ -36,7 +36,7 @@ Note: Node.js will ask you to grant it access the first time you run the server
 
 You should now see the software in the Chrome browser window.
 
-###Create a bat / cmd file on windows to update and run the server and open Chrome with LaserWeb ( thanks Maxime Favre )
+####Create a bat / cmd file on windows to update and run the server and open Chrome with LaserWeb ( thanks Maxime Favre )
 1. Open Notepad
 2. Copy the following but change directory and server type
 CD \
