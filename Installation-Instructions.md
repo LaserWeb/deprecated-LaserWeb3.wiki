@@ -32,7 +32,8 @@ The software is now installed.
 2.	In the command prompt window type "cd \laserweb3" at the command prompt 
 3.	In the command prompt window type "node server-smoothie.js" OR "node server-marlin.js" OR "node server-grbl.js" (Depending on the firmware you intend using) (Note Grbl and Marlin is WIP)
 4.	Start Google Chrome 
-5.	At the top of the Chrome window type "localhost:8000" in the web address bar 
+5.	At the top of the Chrome window type "localhost:8000" in the web address bar
+* Node.js will ask you to grant it access the first time you run the server
 
 You should now see the software in the Chrome browser window.
 
