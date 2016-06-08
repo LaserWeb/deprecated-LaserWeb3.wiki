@@ -22,8 +22,6 @@ On Windows 7 and above, please use the following instructions. We are assuming f
 4.  Type "cd LaserWeb3" 
 5.  Type "npm install" (note we test on SerialPort v3.1.2 - if you have issues make sure that you use the same
 
-
-
 The software is now installed.
 
 ###To start the software:
@@ -37,6 +35,17 @@ The software is now installed.
 Note: Node.js will ask you to grant it access the first time you run the server
 
 You should now see the software in the Chrome browser window.
+
+###Create a bat / cmd file on windows to update and run the server and open Chrome with LaserWeb ( thanks Maxime Favre )
+1. Open Notepad
+2. Copy the following but change directory and server type
+CD \
+CD \laserweb3
+git pull
+start node server-smoothie.js
+start C:\"your location here"\chrome.exe --app="http://localhost:8000/"
+3. Save as type the name you want to call this file ( example LW3.cmd ) and select at the bottom "all files" then save
+4. Just double click the file on the saved location
 
 
 ## Ubuntu
