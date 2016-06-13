@@ -1,4 +1,4 @@
-Start from a clean Rasbian image, on a Raspberry Pi 3
+Start from a clean Rasbian image, on a Raspberry Pi 2 or 3
 
 ### Install Node version 4.x
 ```
