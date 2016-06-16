@@ -65,7 +65,7 @@ start C:\"your location here"\chrome.exe --app="http://localhost:8000/"
 1.  Open Terminal app
 2.  At this point you will be on root of your user profile, its recommended to install Laserweb here
 3.  Type "git clone https://github.com/openhardwarecoza/LaserWeb3.git" (do not type the quotes)
-4.  Type "cd LaserWeb3" (do not type the quotes)
+4.  Type "cd LaserWeb3" 
 5.  Type "npm install" (do not type the quotes) - you'll get an error about node serialport. ignore that
 
 The software is now installed.
@@ -74,8 +74,8 @@ The software is now installed.
 
 1.	Open Terminal app 
 2.	In the command prompt window type "cd \laserweb3" at the command prompt (do not type the quotes)
-3.	In the command prompt window type "node server-smoothie.js"  OR  "node server-grbl.js"  OR  "node server-marlin.js" at the command prompt (do not type the quotes)  (Pick which firmware you are running) (At the time of writing, Marlin and Grbl is WIP)
-4.	Start the google Chrome web browser (software is only tested to work with Chrome)
+3.	In the command prompt window type "node server-smoothie.js"  NBNBNB AS OF JUNE 2016 I HAVENT HAD TIME TO ADD MARLIN AND GRBL TO LASERWEB3.   SEE THE OPEN ISSUES.  WE'LL GET THERE WHEN WE ARE DONE WITH SMOOTHIEWARE.  IF YOU WANT TO HELP,  PLEASE FORK. AND CONTRIBUTE.  OR,  JUST SPEND THE LITTLE BIT OF MONEY AND GET YOURSELF SOME SMOOTHIEWARE BASED CONTROLLER.  STOP HOLDING YOURSELF BACK WITH ARCHIAC HARDWARE (8BIT)
+4.	Start Google Chrome 
 5.	At the top of the Chrome window type "localhost:8000" in the web address bar (do not type the quotes)
 
 You should now see the software in the Chrome browser window.
