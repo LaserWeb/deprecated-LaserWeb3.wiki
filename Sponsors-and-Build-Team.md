@@ -1,6 +1,6 @@
 ## This page is a shout out to anyone who's sponsored the project financially or materially.
 
-**_Want to get involved?_** Simple - we have a couple of [Contributors](https://github.com/openhardwarecoza/LaserWeb/graphs/contributors) on the project, who have devoted time and effort into making LaserWeb better than it was before they joined. Many of these contributors do it for nothing more than the passion of working on an open source project, and some don't even own a laser. 
+**_Want to get involved?_** Simple - we have a couple of [Contributors](https://github.com/openhardwarecoza/LaserWeb3/graphs/contributors) on the project, who have devoted time and effort into making LaserWeb better than it was before they joined. Many of these contributors do it for nothing more than the passion of working on an open source project, and some don't even own a laser. 
 
 Through the wonder that is the global open source community, however, lack of a laser hasn't stopped them! If you follow our team on Google Plus you'll know that we sometimes go as far as having three or four people in different time zones, collaborating on code, while having someone else in the team test it out on real hardware.  It has not been easy, but we won't let that stop us!    
 
@@ -66,17 +66,16 @@ Shop:  [http://www.synthetos.com/](http://www.synthetos.com/)
 ![http://www.synthetos.com/wp-content/uploads/2013/02/8504718578_a8835fed8d_c-800x360.jpg](http://www.synthetos.com/wp-content/uploads/2013/02/8504718578_a8835fed8d_c-800x360.jpg)
 
 ### Scott Thorne for his help in aquiring a 6.5 and 2.5 watt laser diode/driver board for the new laserweb test rig.
-
+### Alex Krause for making and donating the plates for the LaserWeb test rig
 #  Paypal Links
 If you have contributed anything to this project, even a single wiki entry or fixed one line of code, please add your Paypal link below:  We believe in paying it forward!
 
 -[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://github.com/openhardwarecoza/LaserWeb/wiki/SPONSORS#paypal-links)
 
-
 *[@openhardwarecoza](https://github.com/openhardwarecoza):  If you would like to help with paying the prototyping costs, you can shoot me a donation on Paypal if you wish: [https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=45DXEXK9LJSWU](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=45DXEXK9LJSWU) or support me on Patreon: [https://www.patreon.com/openhardwarecoza](https://www.patreon.com/openhardwarecoza) - also, I post all personal donations on https://plus.google.com/collection/UtfYZB  Alternatively you can support me by buying anything from these stores using my affiliate link:   https://www.banggood.com/?p=HO1614632392201406RX
 
 
-*[@funinthefalls](https://github.com/funinthefalls): Being the nerd that I am, I actually enjoy writing the technical documentation for LaseWeb (v1 and v2) as well as helping out on a smoothie project with Peter van der Walt and Arthur Wolfe.  I am currently trying to scrape together everything I need to build a CNC router from one of the OPenBuilds designs, so any hardware or cash donations are very welcome. But a simple "good job" post recognizing the work I do would be just as good. https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HMLY2MKN9XV98 (Thank you Peter for letting me post this donation link!)
+*[@funinthefalls](https://github.com/funinthefalls): Being the nerd that I am, I actually enjoy writing the technical documentation for LaseWeb (v1 and v2) as well as helping out on a smoothie project with Peter van der Walt and Arthur Wolfe.  I am currently trying to scrape together everything I need to build a CNC router from one of the OpenBuilds designs, so any hardware or cash donations are very welcome. But a simple "good job" post recognizing the work I do would be just as good. https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HMLY2MKN9XV98 (Thank you Peter for letting me post this donation link!)
 
 *[@nathanielstenzel](https://github.com/nathanielstenzel): I have helped some with the raster image support, some code cleanup, etc. Pay Pal seems to have red tape for donation buttons, so just call it a [**thank you**](http://paypal.me/NathanielStenzel) if you send me money to thank me for my work. I would gladly accept hardware like a laser diode with driver board. I could mount that on my little CNC router. 
 
