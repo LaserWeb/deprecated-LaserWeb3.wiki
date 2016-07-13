@@ -1,4 +1,4 @@
-Welcome to the LaserWeb3 wiki!
+##Welcome to the LaserWeb3 wiki!
 
 [Install Instructions](https://github.com/openhardwarecoza/LaserWeb3/wiki/Installation-Instructions)
 
