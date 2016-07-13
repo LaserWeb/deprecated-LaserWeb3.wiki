@@ -10,7 +10,7 @@ Through the wonder that is the global open source community, however, lack of a 
 
 If you sell laser machines / parts / electronics / anything remotely related - I am happy to say we'll gladly take your bribe in exchange for sticking your logo on this page and linking to your stores! We'll probably even hook up the hardware you donate and figure out how it works and add that info/specifics/settings to this Wiki! If you have any business common sense, you can see that it is a pretty good ROI out of your marketing budget (;
 
-Don't always send it to me ([@openhardwarecoza](https://github.com/openhardwarecoza)) - please also send donations / hardware to our [Contributors](https://github.com/openhardwarecoza/LaserWeb/graphs/contributors) !
+Don't always send it to me ([@openhardwarecoza](https://github.com/openhardwarecoza)) - please also send donations / hardware to our [Contributors](https://github.com/openhardwarecoza/LaserWeb3/graphs/contributors) !
 
 ## Sponsors:
 
@@ -33,9 +33,8 @@ Shop: [http://robots-everywhere.com/re_site/purchase/l-cheapo/](http://robots-ev
 
 ### FabCreator.com
 
-Shop:  [http://www.fabcreator.com/](http://www.fabcreator.com/) and Coming to Kickstarter!
-
--- Fabcreator is going to be running their lasers off LaserWeb2 
+Shop:  [http://www.fabcreator.com/](http://www.fabcreator.com/) 
+-- Fabcreator is going to be running their lasers off LaserWeb3 
 
 ![http://www.fabcreator.com/images/banner%203%20machines2.jpg](http://www.fabcreator.com/images/banner%203%20machines2.jpg)
 
@@ -43,7 +42,7 @@ Shop:  [http://www.fabcreator.com/](http://www.fabcreator.com/) and Coming to Ki
 
 Shop:  [https://darklylabs.com/emblaser2/](https://darklylabs.com/emblaser2/) 
 
--- We are in talks with DarklyLabs to also use LaserWeb2 with their Emblaser2 when it launches.  Darklylabs is sponsoring hardware to @cinezaster to help develop the Comms layer
+-- We are in talks with DarklyLabs to also use LaserWeb3 with their Emblaser2 when it launches.  Darklylabs is sponsoring hardware to @cinezaster to help develop the Comms layer
 
 ![https://darklylabs.com/wp-content/uploads/2016/04/press03tweaked-1024x575.png](https://darklylabs.com/wp-content/uploads/2016/04/press03tweaked-1024x575.png)
 
@@ -67,6 +66,7 @@ Shop:  [http://www.synthetos.com/](http://www.synthetos.com/)
 
 ### Scott Thorne for his help in aquiring a 6.5 and 2.5 watt laser diode/driver board for the new laserweb test rig.
 ### Alex Krause for making and donating the plates for the LaserWeb test rig
+
 #  Paypal Links
 If you have contributed anything to this project, even a single wiki entry or fixed one line of code, please add your Paypal link below:  We believe in paying it forward!
 
