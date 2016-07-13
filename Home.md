@@ -4,9 +4,9 @@ Welcome to the LaserWeb3 wiki!
 
 [Donate](http://openhardwarecoza.github.io/donate)
 
-[Sponsors and Build Team]https://github.com/openhardwarecoza/LaserWeb3/wiki/Sponsors-and-Build-Team
+[Sponsors and Build Team](https://github.com/openhardwarecoza/LaserWeb3/wiki/Sponsors-and-Build-Team)
 
-[Raspberry Pi Image Build]https://github.com/openhardwarecoza/LaserWeb3/wiki/Raspberry-Pi-Image-Build
+[Raspberry Pi Image Build](https://github.com/openhardwarecoza/LaserWeb3/wiki/Raspberry-Pi-Image-Build)
 
 
 
