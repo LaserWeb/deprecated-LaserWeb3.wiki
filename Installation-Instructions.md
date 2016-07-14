@@ -17,7 +17,7 @@ On Windows 7 and above, please use the following instructions. We are assuming f
 1. Download and install Node.js version Node LTS from https://nodejs.org/en/download/
 2. Install Google Chrome if not already installed
 3. Download and install Git For Windows from https://git-scm.com/download/win
-4.  Upgrade your Smoothie based controller to the latest Edge build of the firmware.  This is NB - LaserWeb3 wont work with old builds.
+4. Upgrade your Smoothie based controller to the Master Branch build of the firmware.  This is NB - LaserWeb3 wont work with old builds, or the most recent edge build.
 5.  Uninstall old versions of node.js (version 0.12 etc) - we are going to need a clean install of Node 4 LTS
 
 ###LaserWeb install instructions:
@@ -65,7 +65,7 @@ start C:\"your location here"\chrome.exe --app="http://localhost:8000/"
 1. Download and install Node.js version Node LTS from https://nodejs.org/en/download/
 2. Install Google Chrome if not already installed
 3. Download and install Git For Windows from https://git-scm.com/download/mac
-4.  Upgrade your Smoothie based controller to the latest Edge build of the firmware.  This is NB - LaserWeb3 wont work with old builds.
+4. Upgrade your Smoothie based controller to the Master Branch build of the firmware.  This is NB - LaserWeb3 wont work with old builds, or the most recent edge build.
 5.  Uninstall old versions of node.js (version 0.12 etc) - we are going to need a clean install of Node 4 LTS
 
 
@@ -115,5 +115,5 @@ Old instructions were https://github.com/openhardwarecoza/LaserWeb/wiki/Installa
 ## Vagrant, Docker, etc
 
 Outdated, please help us with updated procedures
-Old instrucions was https://github.com/openhardwarecoza/LaserWeb/wiki/Installation
+Old instruction was https://github.com/openhardwarecoza/LaserWeb/wiki/Installation
 
