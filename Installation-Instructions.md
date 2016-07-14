@@ -117,6 +117,3 @@ Old instructions were https://github.com/openhardwarecoza/LaserWeb/wiki/Installa
 Outdated, please help us with updated procedures
 Old instrucions was https://github.com/openhardwarecoza/LaserWeb/wiki/Installation
 
-## Update to the current build
-
-While on Windows CMD or Apple / Linux Terminal in the Laserweb3 directory type "git pull" (do not type the quotes) to get your version updated.
