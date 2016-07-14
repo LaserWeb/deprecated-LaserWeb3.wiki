@@ -91,7 +91,11 @@ If you have contributed anything to this project, even a single wiki entry or fi
 Peter Van der Walt - Creator, core and user interface, Chief cook and bottle washer, tech guru extraordinaire, over worked and under paid OpenSource hardware and software developer, and all around good guy.
 
 Ariel Yahni - Beta tester and bug hunter / new feature ideas
+
 Toon Nelissen - Communication layers
+
 Sebastien Mischler - STL Slicer
-Nathaniel Stenzel - Raster module (his code sped it up by a faxctor of 50!)
+
+Nathaniel Stenzel - Raster module (his code sped it up by a factor of 50!)
+
 Anthony Bolgar - Documentation, beta tester and bug hunter
