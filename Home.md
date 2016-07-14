@@ -2,6 +2,8 @@
 
 [Install Instructions](https://github.com/openhardwarecoza/LaserWeb3/wiki/Installation-Instructions)
 
+[Quick Start](https://github.com/openhardwarecoza/LaserWeb3/wiki/Quick-Start)
+
 [Donate](http://openhardwarecoza.github.io/donate)
 
 [Sponsors and Build Team](https://github.com/openhardwarecoza/LaserWeb3/wiki/Sponsors-and-Build-Team)
