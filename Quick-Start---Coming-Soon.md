@@ -1,3 +1,6 @@
+**************COMING SOON*******************
+
+
 This is just a very limited set of instructions, enough to get you up and running and exploring the new features LaserWeb3 has to offer.
 
 ## Connecting LaserWeb3 to your machine
