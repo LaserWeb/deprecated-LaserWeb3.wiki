@@ -4,9 +4,9 @@
 
 [Quick Start](https://github.com/openhardwarecoza/LaserWeb3/wiki/Quick-Start)
 
-[Donate](http://openhardwarecoza.github.io/donate)
+[Donate - All of Peter's Projects](http://openhardwarecoza.github.io/donate)
 
-[Sponsors and Build Team](https://github.com/openhardwarecoza/LaserWeb3/wiki/Sponsors-and-Build-Team)
+[LaserWeb3 Sponsors and Development Team](https://github.com/openhardwarecoza/LaserWeb3/wiki/Sponsors-and-Build-Team)
 
 [Raspberry Pi Image Build](https://github.com/openhardwarecoza/LaserWeb3/wiki/Raspberry-Pi-Image-Build)
 
