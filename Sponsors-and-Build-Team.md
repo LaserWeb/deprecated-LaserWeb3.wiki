@@ -1,5 +1,7 @@
 ## This page is a shout out to anyone who's sponsored the project financially or materially.
 
+_**All 3 release versions LaserWeb were created and maintained by Peter Van der Walt**_ - Creator of the LaseWeb core and user interface, chief cook and bottle washer, tech guru extraordinaire, over worked and under paid OpenSource hardware and software developer, and all around good guy.
+
 **_Want to get involved?_** Simple - we have a couple of [Contributors](https://github.com/openhardwarecoza/LaserWeb3/graphs/contributors) on the project, who have devoted time and effort into making LaserWeb3 better than it was before they joined. Many of these contributors do it for nothing more than the passion of working on an open source project, and some don't even own a laser. 
 
 Through the wonder that is the global open source community, however, lack of a laser hasn't stopped them! If you follow our team on Google Plus you'll know that we sometimes go as far as having three or four people in different time zones, collaborating on code, while having someone else in the team test it out on real hardware.  It has not been easy, but we won't let that stop us!    
