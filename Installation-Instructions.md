@@ -69,10 +69,10 @@ start C:\"your location here"\chrome.exe --app="http://localhost:8000/"
 5.  Uninstall old versions of node.js (version 0.12 etc) - we are going to need a clean install of Node 4 LTS
 
 
-###LaserWeb install instructions:
+###LaserWeb3 install instructions:
 
 1.  Open Terminal app
-2.  At this point you will be on root of your user profile, its recommended to install Laserweb here
+2.  At this point you will be on root of your user profile, its recommended to install Laserweb3 here
 3.  Type "git clone https://github.com/openhardwarecoza/LaserWeb3.git" (do not type the quotes)
 4.  Type "cd LaserWeb3" 
 5.  Type "npm install" (do not type the quotes) - you'll get an error about node serialport. ignore that
@@ -96,7 +96,7 @@ You should now see the software in the Chrome browser window.
 ##Create a script file on OSX ( should work on Linux ) to update and run the server and open Chrome with LaserWeb
 1. Open TextEdit
 2. Copy the following but change directory and server type
-cd laserweb3 ( or the complete path to you Laserweb folder )
+cd laserweb3 ( or the complete path to you Laserweb3 folder )
 git pull
 start node server-smoothie
 google-chrome http://localhost:8000
