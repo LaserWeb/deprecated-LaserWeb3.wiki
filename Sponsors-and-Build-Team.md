@@ -96,6 +96,8 @@ Toon Nelissen - Communication layers
 
 Sebastien Mischler - STL Slicer
 
-Nathaniel Stenzel - Raster module (his code sped it up by a factor of 50!)
+Nathaniel Stenzel - Intial work on Raster module 
+
+Hakan Bastedt - Massive code cleanups and speed/ram usage refactoring work
 
 Anthony Bolgar - Documentation, beta tester and bug hunter
