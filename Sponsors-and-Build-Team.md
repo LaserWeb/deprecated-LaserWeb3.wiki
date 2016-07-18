@@ -88,7 +88,7 @@ If you have contributed anything to this project, even a single wiki entry or fi
 
 ##Build Team
 
-Peter Van der Walt - Creator, core and user interface, Chief cook and bottle washer, tech guru extraordinaire, over worked and under paid OpenSource hardware and software developer, and all around good guy.
+Peter Van der Walt - Creator, core and user interface, tech guru extraordinaire, over worked and under paid OpenSource hardware and software developer, and all around good guy.
 
 Ariel Yahni - Beta tester and bug hunter / new feature ideas
 
