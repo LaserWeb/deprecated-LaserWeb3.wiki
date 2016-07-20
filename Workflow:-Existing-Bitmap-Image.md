@@ -8,7 +8,7 @@ Here I'm just grabbing a random image of Google Images (no copyright infringemen
 
 3.  Open the file in LaserWeb
 
-Now, you have two option:  Raster it as is,   or Trace (convert) it to a Vector paths:
+## Now, you have two option:  Raster it as is,   or Trace (convert) it to a Vector paths:
 
 ### Raster Engraving
 
