@@ -24,4 +24,32 @@ Here I'm just grabbing a random image of Google Images (no copyright infringemen
 
 4.  Run the job:  The result of a Raster job, is a finely grayscaled image.  Usually better suited to photographs and gradients.  Unfortunately, lasering a raster is a time consuming job, since it scans over the image creating it line by line 
 
+### Trace to Vector
+
+Vector tracing uses the popular opensource "Potrace" library to convert bitmap images to path data.   It works best with high contrast images, since its internal algorith uses the differences in darkness to differentiate between areas belonging to the same path
+
+1.  After opening the bitmap, click the CAM tab, and then expand the relevant file.   Click the orange "Trace to Vector" button
+
+[[tracetovector.PNG]]
+
+2.  You should see an extra tab appear, as well as an extra entry in the CAM tab, named <original-filename>.svg (the trace file is presented to LaserWeb as an SVG)
+
+3.  At this point you can click the close button on the tab of the original image, as we no longer need it.  We just want to work with the vector going forward.  Expand the traced file on the CAM tab, and adjust your cut settings
+
+[[vectors.PNG]]
+
+4.  Run the job:  The result of a Vector job is a quick and easy cut, but with less detail than a raster.  It is however very useful for text / outline based work as well as things where the level of detail is not as important.  The speed of vector jobs are a huge win though
+
+
+
+
+
+
+
+
+
+
+
+
+
 
