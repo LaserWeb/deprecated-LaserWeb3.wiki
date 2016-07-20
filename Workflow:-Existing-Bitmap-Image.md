@@ -1,14 +1,14 @@
-1.  Find an existing image / draw an image in the application of your choosing
+Find an existing image / draw an image in the application of your choosing
 
 Here I'm just grabbing a random image of Google Images (no copyright infringement meant) 
 
 [[g-images.PNG]]
 
-2.  JPEG, GIF, BMP and PNG are all supported
+JPEG, GIF, BMP and PNG are all supported
 
-3.  Open the file in LaserWeb
+Open the file in LaserWeb
 
-## Now, you have two option:  Raster it as is,   or Trace (convert) it to a Vector paths:
+## Now, you have two options:  Raster it as is,   or Trace (convert) it to a Vector paths:
 
 ### Raster Engraving
 
@@ -23,6 +23,8 @@ Here I'm just grabbing a random image of Google Images (no copyright infringemen
 [[gcode generated.PNG]]
 
 4.  Run the job:  The result of a Raster job, is a finely grayscaled image.  Usually better suited to photographs and gradients.  Unfortunately, lasering a raster is a time consuming job, since it scans over the image creating it line by line 
+
+[[rasterresult.jpg]]
 
 ### Trace to Vector
 
@@ -43,11 +45,11 @@ Vector tracing uses the popular opensource "Potrace" library to convert bitmap i
 
 5.  Run the job:  The result of a Vector job is a quick and easy cut, but with less detail than a raster.  It is however very useful for text / outline based work as well as things where the level of detail is not as important.  The speed of vector jobs are a huge win though
 
+[[vectorresult.jpg]]
 
 
 
-
-
+NB:  Compare the two images (Vector and Raster) to each other:  Big difference right?  
 
 
 
