@@ -36,9 +36,12 @@ Vector tracing uses the popular opensource "Potrace" library to convert bitmap i
 
 3.  At this point you can click the close button on the tab of the original image, as we no longer need it.  We just want to work with the vector going forward.  Expand the traced file on the CAM tab, and adjust your cut settings
 
+4.  Adjust the "SVG Resolution" to the correct DPI for the image (understanding DPI falls beyond the scope of this guide.  But lets say you draw a picture for 100x100mm at 150DPI,  the resulting PNG will be (100mm / 25.4mm * 150 = 886x886 pixels big.  To get the pixels back to MM we scale it by the appropriate DPI.  You can also cheat a little and play with the DPI till the size is achieved that you want the picture to be.
+
+
 [[vectors.PNG]]
 
-4.  Run the job:  The result of a Vector job is a quick and easy cut, but with less detail than a raster.  It is however very useful for text / outline based work as well as things where the level of detail is not as important.  The speed of vector jobs are a huge win though
+5.  Run the job:  The result of a Vector job is a quick and easy cut, but with less detail than a raster.  It is however very useful for text / outline based work as well as things where the level of detail is not as important.  The speed of vector jobs are a huge win though
 
 
 
