@@ -4,7 +4,9 @@
 
 ## Install Instructions
 
-| [[iconwindows.png]] | [[iconmac.png]] | [[iconpi.png]] | [[iconlinux.png]] | 
+ [[iconwindows.png]]  [[iconmac.png]]  [[iconpi.png]]  [[iconlinux.png]] | 
+
+
 ## Disclaimer
 By using this software, the user accepts complete responsibility for each and every aspect of safety associated with the use of the Laser machine, Laser system and LaserWeb3 Software.
 
