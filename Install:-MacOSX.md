@@ -23,7 +23,7 @@ The software is now installed.
 
 1.	Open Terminal app 
 2.	In the command prompt window type "cd \laserweb3" at the command prompt (do not type the quotes)
-3.	In the command prompt window type "node server-smoothie.js"  
+3.	In the command prompt window type "node server-smoothie-grbl.js"  
 
 NBNBNB AS OF JUNE 2016 I HAVENT HAD TIME TO ADD MARLIN AND GRBL TO LASERWEB3.   SEE THE OPEN ISSUES.  WE'LL GET THERE WHEN WE ARE DONE WITH SMOOTHIEWARE.  IF YOU WANT TO HELP,  PLEASE FORK. AND CONTRIBUTE.  OR,  JUST SPEND THE LITTLE BIT OF MONEY AND GET YOURSELF SOME SMOOTHIEWARE BASED CONTROLLER.  STOP HOLDING YOURSELF BACK WITH ARCHIAC HARDWARE (8BIT)
 
@@ -38,7 +38,7 @@ You should now see the software in the Chrome browser window.
 2. Copy the following but change directory and server type
 cd laserweb3 ( or the complete path to you Laserweb3 folder )
 git pull
-start node server-smoothie
+start node server-smoothie-grbl
 google-chrome http://localhost:8000
 3. Save the file to your preferred location, choose a cool name
 4. Remove the .txt extension from the file
