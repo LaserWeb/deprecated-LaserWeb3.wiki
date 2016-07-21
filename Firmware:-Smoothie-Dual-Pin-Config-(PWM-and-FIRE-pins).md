@@ -1,3 +1,8 @@
+This config sets up Smoothieware with a dual pin config:
+
+1.  A PWM pin (1.23) to make a PWM signal for a IN/POWER signal
+2.  A SWITCH module on pin 0.26 to use for TH/TL/FIRE 
+
 ```
 # Laser module configuration
 laser_module_enable                          true            # Whether to activate the laser module at all. All configuration is ignored if false.
