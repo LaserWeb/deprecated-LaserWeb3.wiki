@@ -4,7 +4,7 @@
 
 ## Install Instructions
 
- [[iconwindows.png]]  [[iconmac.png]]  [[iconpi.png]]  [[iconlinux.png]] | 
+ [[iconwindows.png](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-Windows)]  [[iconmac.png](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-MacOSX)]  [[iconpi.png](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-Raspberry-Pi-Image-Build)]  [[iconlinux.png](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-Linux)] 
 
 
 ## Disclaimer
