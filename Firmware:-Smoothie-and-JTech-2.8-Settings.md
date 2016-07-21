@@ -24,7 +24,7 @@ laser_module_pwm_period                         20             # this sets the p
 
 By default its setup to 20 microseconds so that would mean 50KHz and we need 5KHz. So change that value to 200.
 
-Bellow you’ll find some tests done with the calibration widget in Laserweb
+Bellow you’ll find some tests done in Laserweb
  
 ![calibration smoothie](https://cloud.githubusercontent.com/assets/16444438/12815832/e61e3fe8-cb16-11e5-8ef6-2c57f1f76259.jpg)
 
