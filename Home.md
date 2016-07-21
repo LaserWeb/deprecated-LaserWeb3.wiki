@@ -5,9 +5,13 @@
 ## Install Instructions
 
 
-[![Windows Install Instructions](iconwindows.png)](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-Windows)
+[![Windows Install Instructions](wiki/iconwindows.png)](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-Windows)
 
-[![[iconwindows.png]]](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-Windows)  [![[iconmac.png]]](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-MacOSX)  [![[iconpi.png]]](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-Raspberry-Pi-Image-Build)  [![[iconlinux.png]]](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-Linux) 
+[![Mac osX Install Instructions](wiki/iconmac.png)](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-MacOSX)
+
+[![Raspberry Pi Install Instructions](wiki/iconpi.png)](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-Raspberry-Pi-Image-Build)
+
+[![Linux Install Instructions](wiki/iconlinux.png)](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-Linux)
 
 
 ## Disclaimer
