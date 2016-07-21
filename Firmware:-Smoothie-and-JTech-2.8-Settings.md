@@ -1,4 +1,4 @@
-If you want to use a laser diode with Laserweb bellow you will find some settings and recommendations.
+If you want to use a laser diode with Laserweb below you will find some settings and recommendations.
 
 ### JTech Photonics Laser Driver
 
