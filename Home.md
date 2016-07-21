@@ -1,12 +1,18 @@
 #LaserWeb3
 
-##Welcome to the LaserWeb3 wiki!
+
 
 ## Install Instructions
 
 
 [![Windows Install Instructions](wiki/iconwindows.png)](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-Windows) [![Mac osX Install Instructions](wiki/iconmac.png)](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-MacOSX) [![Raspberry Pi Install Instructions](wiki/iconpi.png)](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-Raspberry-Pi-Image-Build) [![Linux Install Instructions](wiki/iconlinux.png)](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-Linux)
 
+
+## Support
+
+*  User support:  Community forum and news, social hangout:  [https://plus.google.com/communities/115879488566665599508](https://plus.google.com/communities/115879488566665599508)
+
+*  Bug Reports / Development  [https://github.com/openhardwarecoza/LaserWeb3/issues](https://github.com/openhardwarecoza/LaserWeb3/issues)
 
 ## Disclaimer
 By using this software, the user accepts complete responsibility for each and every aspect of safety associated with the use of the Laser machine, Laser system and LaserWeb3 Software.
