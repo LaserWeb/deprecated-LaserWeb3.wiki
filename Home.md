@@ -5,6 +5,8 @@
 ## Install Instructions
 
 
+[![Windows Install Instructions](iconwindows.pn)](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-Windows)
+
 [![[iconwindows.png]]](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-Windows)  [![[iconmac.png]]](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-MacOSX)  [![[iconpi.png]]](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-Raspberry-Pi-Image-Build)  [![[iconlinux.png]]](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-Linux) 
 
 
