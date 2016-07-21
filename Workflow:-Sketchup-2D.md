@@ -2,6 +2,8 @@ So you have a 2D drawing in Sketchup (or a 3D drawing that you manually unpacked
 
 [[sketchup1.PNG]]
 
+*  Install the Guitarlist DXF/STL Plugin
+
 Well, best way of getting files out of Sketchup and into LaserWeb - is via DXF.   Sketchup Make (free version) does not come with DXF export built in, but that is easily fixed with the [Free Guitarlist DXF and STL Export Plugin](http://www.guitar-list.com/download-software/convert-sketchup-skp-files-dxf-or-stl).  Download and install the plugin (Note I have tested all of them and this one is by far the best! I absolutely love it for DXF and STL export from Sketchup)
 
 *  Once the plugin is installed, you can launch it from Tools -> Export to DXF or STL in Sketchup:
