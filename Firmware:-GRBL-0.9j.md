@@ -1,3 +1,8 @@
+### Starting LaserWeb
+
+Run 'node server-grbl.js'
+
+
 ### Settings- GCODE
 The shown example GCODE under Settings -  GCode should not be blindly followed for Grbl.   Since Grbl does not support MCodes like M80,  etc
 
