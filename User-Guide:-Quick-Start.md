@@ -1,6 +1,6 @@
-This is just a very limited set of instructions, enough to get you up and running and exploring the new features LaserWeb3 has to offer.
+This is just a very limited set of instructions, enough to get you up and running and exploring the new features LaserWeb has to offer.
 
-## Connecting LaserWeb3 to your machine
+## Connecting LaserWeb to your machine
 
 Ethernet is not finished yet, so the only option is to connect via USB. Make sure that USB is chosen, choose the correct Com port for your smoothieboard, and baud rate is 115K or 250k and click Connect.
 
