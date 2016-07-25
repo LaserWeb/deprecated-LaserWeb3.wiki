@@ -29,7 +29,7 @@ sudo apt-get update
 sudo apt-get install git
 ```
 
-### Download LaserWeb3
+### Download LaserWeb
 
 ```
 cd /home/pi
@@ -38,14 +38,14 @@ cd LaserWeb3
 npm install
 ```
 
-### Manually start LaserWeb3
+### Manually start LaserWeb
 
 ```
 cd /home/pi/LaserWeb3
 node server-smoothie-grbl.js
 ```
 
-### Setup Systemd to automatically start LaserWeb3
+### Setup Systemd to automatically start LaserWeb
 
 ```
 cp /home/pi/LaserWeb3/laserweb3.service /etc/systemd/system/laserweb3.service
@@ -53,12 +53,12 @@ sudo systemctl enable laserweb3.service
 sudo systemctl start laserweb3
 ```
 
-You can check the status of LaserWeb3 with
+You can check the status of LaserWeb with
 ```
 sudo systemctl status laserweb3
 ```
 
-You can restart LaserWeb3 with
+You can restart LaserWeb with
 ```
 sudo systemctl restart laserweb3
 ```
