@@ -9,7 +9,7 @@ On Windows 7 and above, please use the following instructions. We are assuming f
 1. Download and install Node.js version Node LTS from https://nodejs.org/en/download/
 2. Install Google Chrome if not already installed
 3. Download and install Git For Windows from https://git-scm.com/download/win
-4. Upgrade your Smoothie based controller to the Master Branch build of the firmware.  This is NB - LaserWeb3 wont work with old builds, or the most recent edge build.
+4. Upgrade your Smoothie based controller to the Master Branch build of the firmware.  This is NB - LaserWeb wont work with old builds, or the most recent edge build.
 5.  Uninstall old versions of node.js (version 0.12 etc) - we are going to need a clean install of Node 4 LTS
 
 ###LaserWeb install instructions:
@@ -46,5 +46,5 @@ CD \laserweb3 ( or the complete path to you Laserweb folder )
 git pull
 start node server-smoothie-grbl.js
 start C:\"your location here"\chrome.exe --app="http://localhost:8000/"
-3. Save as type the name you want to call this file ( example LW3.cmd ) and select at the bottom "all files" then save
+3. Save as type the name you want to call this file ( example LW.cmd ) and select at the bottom "all files" then save
 4. Just double click the file on the saved location
