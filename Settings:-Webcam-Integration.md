@@ -10,4 +10,4 @@
 
 *  Webcam image gets overlayed behind the grid on the viewer.   Adjust your camera so that scaling / zero point etc are accurate
 
-*  With Google Chrome, this will only work when connecting to localhost, at least until LaserWeb3 implements HTTPS.
+*  With Google Chrome, this will only work when connecting to localhost, at least until LaserWeb implements HTTPS.
