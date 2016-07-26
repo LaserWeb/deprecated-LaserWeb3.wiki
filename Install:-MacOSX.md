@@ -23,9 +23,9 @@ The software is now installed.
 
 1.	Open Terminal app 
 2.	In the command prompt window type "cd \laserweb3" at the command prompt (do not type the quotes)
-3.	In the command prompt window type "node server-smoothie-grbl.js"  
+3.	In the command prompt window type "node server-smoothie.js"  or "node server-grbl.js" according to your controller.
 
-NBNBNB AS OF JUNE 2016 I HAVENT HAD TIME TO ADD MARLIN AND GRBL TO LASERWEB.   SEE THE OPEN ISSUES.  WE'LL GET THERE WHEN WE ARE DONE WITH SMOOTHIEWARE.  IF YOU WANT TO HELP,  PLEASE FORK. AND CONTRIBUTE.  OR,  JUST SPEND THE LITTLE BIT OF MONEY AND GET YOURSELF SOME SMOOTHIEWARE BASED CONTROLLER.  STOP HOLDING YOURSELF BACK WITH ARCHIAC HARDWARE (8BIT)
+Note:  Marlin not implemented yet!  Only Smoothie and Grbl
 
 
 4.	Start Google Chrome 
@@ -36,10 +36,12 @@ You should now see the software in the Chrome browser window.
 ##Create a script file on OSX ( should work on Linux ) to update and run the server and open Chrome with LaserWeb
 1. Open TextEdit
 2. Copy the following but change directory and server type
-cd laserweb3 ( or the complete path to you Laserweb3 folder )
-git pull
-start node server-smoothie-grbl
+
+```cd laserweb3 ( or the complete path to you Laserweb3 folder )
+start node server-smoothie    `or`  start node server-smoothie
 google-chrome http://localhost:8000
+```
+
 3. Save the file to your preferred location, choose a cool name
 4. Remove the .txt extension from the file
 5. open terminal an make the file executable by typing "chmod 744 yourfilename" ( you need to be in the same folder )
