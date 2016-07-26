@@ -35,7 +35,7 @@ sudo apt-get install git
 ### Download LaserWeb
 
 ```
-cd /home/pi
+cd ~
 git clone https://github.com/openhardwarecoza/LaserWeb3.git
 cd LaserWeb3
 npm install
@@ -44,9 +44,18 @@ npm install
 ### Manually start LaserWeb
 
 ```
-cd /home/pi/LaserWeb3
+cd ~/LaserWeb3
 node server-smoothie.js
 ```
+
+or  
+
+
+```
+cd ~/LaserWeb3
+node server-grbl.js
+```
+
 
 ### Setup Systemd to automatically start LaserWeb
 
