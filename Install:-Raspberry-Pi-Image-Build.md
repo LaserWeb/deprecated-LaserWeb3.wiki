@@ -42,8 +42,16 @@ npm install
 
 ```
 cd /home/pi/LaserWeb3
-node server-smoothie-grbl.js
+node server-smoothie-smoothie.js   
 ```
+
+or
+
+```
+cd /home/pi/LaserWeb3
+node server-smoothie-grbl.js   
+```
+
 
 ### Setup Systemd to automatically start LaserWeb
 
