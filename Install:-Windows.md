@@ -44,7 +44,7 @@ You should now see the software in the Chrome browser window.
 CD \
 CD \laserweb3 ( or the complete path to you Laserweb folder )
 git pull
-start node server-smoothie-grbl.js
-start C:\"your location here"\chrome.exe --app="http://localhost:8000/"
+start node server-smoothie.js
+start http://localhost:8000/
 3. Save as type the name you want to call this file ( example LW.cmd ) and select at the bottom "all files" then save
 4. Just double click the file on the saved location
