@@ -32,17 +32,3 @@ Note:  Marlin not implemented yet!  Only Smoothie and Grbl
 5.	At the top of the Chrome window type "localhost:8000" in the web address bar (do not type the quotes)
 
 You should now see the software in the Chrome browser window.
-
-##Create a script file on OSX ( should work on Linux ) to update and run the server and open Chrome with LaserWeb
-1. Open TextEdit
-2. Copy the following but change directory and server type
-
-```cd laserweb3 ( or the complete path to you Laserweb3 folder )
-start node server-smoothie    `or`  start node server-smoothie
-google-chrome http://localhost:8000
-```
-
-3. Save the file to your preferred location, choose a cool name
-4. Remove the .txt extension from the file
-5. open terminal an make the file executable by typing "chmod 744 yourfilename" ( you need to be in the same folder )
-6. Double click to run Laserweb3
