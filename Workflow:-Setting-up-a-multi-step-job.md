@@ -22,7 +22,7 @@ You now have 3 saved files that will be used in LaserWeb to create the multi-ste
 8. The 3 files are manually positioned using the offset functions.
 9. After everything is in its desired position, and the processing order is correct (Files are processed from left to right of the tabs at the top of the page), press "Generate G Code". It will create 3 sections of GCODE. 
 10. Save the file and/or run the job by pressing the "Process" button at the bottom of the "End GCODE" window or press the "X" icon on the left menu.
-11, Now press "RUN GCODE"    
+11. Now press "RUN GCODE"    
 
 
 
