@@ -1,8 +1,8 @@
-This workflow leads to an automated multi-step laser job using vector graphics editing software and LaserWeb.
+##This workflow leads to an automated multi-step laser job using vector graphics editing software and LaserWeb.
 
 In the vector program of your choice plan out the object you want to make. Think about it in steps and each step will be on it’s own layer. For this example 3 layers are used. A layer for ETCH, a layer for CUT-THROUGH and a layer for CUT-OUTLINE. This example job would be to etch the date “2016” into the surface, then cut through the logo and then finally cut out the shape.
 
-The process is as follows:
+##The process is as follows:
 
 1. Turn off the 1st 2 layers and leave the CUT-OUTLINE layer visible. Save this as an .svg file called outline (or whatever makes sense to you).
 2. Turn off that layer and turn on the CUT-THROUGH layer and save that as an .svg file called logo (or whatever makes sense to you.
@@ -10,7 +10,7 @@ The process is as follows:
 
 You now have 3 saved files that will be used in LaserWeb to create the multi-step job. You can now exit from your vector graphics editing software.
 
-To create the multistep job:
+##To create the multistep job:
 
 1. Start LaserWeb
 2. Load each file into LaseWeb using the "Open" button. As each file opens it will create a tab with the file name.
