@@ -1,3 +1,5 @@
+Courtesy of SuperDave42
+
 LaserWeb likes “polyline” artwork. Using Solidworks we can export Polyline .DXF files easily.
 
 
