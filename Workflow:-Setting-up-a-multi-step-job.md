@@ -19,9 +19,6 @@ You now have 3 saved files that will be used in LaserWeb to create the multi-ste
 ##To create the multistep job:
 
 1. Start LaserWeb
-
-[[ai7.png]]
-
 2. Load each file into LaseWeb using the "Open" button. As each file opens it will create a tab with the file name.
 3. The order you open the files determines the order they will be processed in. 
 4. Open the ETCH file called date first.
