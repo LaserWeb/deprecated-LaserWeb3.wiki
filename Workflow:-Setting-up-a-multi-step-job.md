@@ -4,7 +4,7 @@ Process documented by SuperDave42.
 
 In the vector program of your choice plan out the object you want to make. Think about it in steps and each step will be on it’s own layer. For this example 3 layers are used. A layer for ETCH, a layer for CUT-THROUGH and a layer for CUT-OUTLINE. This example job would be to etch the date “2016” into the surface, then cut through the logo and then finally cut out the shape.
 
-[Wiki/ai17.png]
+
 
 ##The process is as follows:
 
