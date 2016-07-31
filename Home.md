@@ -10,7 +10,7 @@
 
 ## Support
 
-*  User support:  Community forum and news, social hangout:  [LaserWeb](https://plus.google.com/u/0/communities/115879488566665599508)
+*  User support:  Community forum and news, social hangout:  [LaserWeb](https://plus.google.com/u/0/communities/115879488566665599508) a google+ community
 
 *  Bug Reports / Development  [https://github.com/openhardwarecoza/LaserWeb3/issues](https://github.com/openhardwarecoza/LaserWeb3/issues)
 
