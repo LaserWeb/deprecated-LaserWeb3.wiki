@@ -19,20 +19,30 @@ You now have 3 saved files that will be used in LaserWeb to create the multi-ste
 ##To create the multistep job:
 
 1. Start LaserWeb
+
 [[ai7.png]]
+
 2. Load each file into LaseWeb using the "Open" button. As each file opens it will create a tab with the file name.
 3. The order you open the files determines the order they will be processed in. 
 4. Open the ETCH file called date first.
 5. Open the CUT-THROUGH file called logo.
 6. Open the CUT-OUTLINE file called outline.
+
 [[ai11.png]]
+
 7. After all 3 files are loaded, edit each files parameters for the end result desired.
 8. The 3 files are manually positioned using the offset functions.
+
 [[ai13.png]]
+
 9. After everything is in its desired position, and the processing order is correct (Files are processed from left to right of the tabs at the top of the page), press "Generate G Code". It will create 3 sections of GCODE. 
+
 [[ai15.png]]
+
 10. Save the file and/or run the job by pressing the "Process" button at the bottom of the "End GCODE" window or press the "X" icon on the left menu.
+
 [[ai16.png]]
+
 11. Now press "RUN GCODE"    
 
 
