@@ -1,6 +1,9 @@
-LaserWeb Test-Fire  Macro Button
+Courtesy of Superdave42
 
-This is a clever way to create a “test-Fire” button in the LaserWeb GUI.    I found that by pressing the test-fire button on my laser power supply that it fires at 100% power and totally blasts through tape when trying to align the beam.  I have removed my POT and Test-Fire button from the control panel on my K40 machine.  For a simple way to initiate a very fast pulse at whatever power range you want, follow this quick guide.  
+##LaserWeb Test-Fire  Macro Button
+
+This is a clever way to create a “test-Fire” button in the LaserWeb GUI. For a simple way to initiate a very fast pulse at whatever power range you want, follow this quick guide.  
+
 We will use the  MACRO PANEL  within the LaserWeb GUI  to create 2 different buttons.
 
 The first button will fire the laser for 1/10 second pulse at 10% power. The second button will fire for the same pulse duration but at 20% power.
@@ -23,7 +26,7 @@ You can also choose a color for your new custom button.
 
 [[4.jpg]]
 
-Step 5:   Hey this Macro Panel is cool, while we are still here lets add a second button to fire the laser for the same duration but at 20% power.
+Step 5:   While we are still here lets add a second button to fire the laser for the same duration but at 20% power.
 
 
 
