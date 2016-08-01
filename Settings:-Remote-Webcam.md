@@ -31,3 +31,5 @@ LD_LIBRARY_PATH=/home/pi/mjpg-streamer/mjpg-streamer-experimental /usr/local/bin
 >It should show a single photo from your pi camera.  Press f5 to refresh the page and get an updated view as you move something in front of camera
 
 * Configure a Remote Camera instance in LaserWeb3:
+
+[[remote cam.PNG]]
