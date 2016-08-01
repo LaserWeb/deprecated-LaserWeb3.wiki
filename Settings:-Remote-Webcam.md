@@ -30,3 +30,4 @@ LD_LIBRARY_PATH=/home/pi/mjpg-streamer/mjpg-streamer-experimental /usr/local/bin
 >Open a browser and access:  ```http://192.168.1.100:8080/?action=snapshot```   (replace 192.168.1.100 with the IP of your Pi) 
 >It should show a single photo from your pi camera.  Press f5 to refresh the page and get an updated view as you move something in front of camera
 
+* Configure a Remote Camera instance in LaserWeb3:
