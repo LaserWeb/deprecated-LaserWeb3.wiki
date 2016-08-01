@@ -18,6 +18,10 @@ NB NOTE Full MJPEG and VIDEO streams are NOT supported - since we need static im
 
 Next, install and configure the RPI Camera as usual:  NOTE this should also work with any USB webcam that support V4L
 
+Instructions:  [https://www.raspberrypi.org/documentation/configuration/camera.md](https://www.raspberrypi.org/documentation/configuration/camera.md)
+
 * Run MJPG_Streamer ``` 
 LD_LIBRARY_PATH=/home/pi/mjpg-streamer/mjpg-streamer-experimental /usr/local/bin/mjpg_streamer -i "input_raspicam.so -fps 15 -q 50 -x 640 -y 480" -o "output_http.so -p 8080 -w /usr/local/www" &
+
+*  Test that MJPG_Streamer can display your Pi Camera:   Open a browser and access:  ```http://192.168.1.100:8080/?action=snapshot```   (replace 192.168.1.100 with the IP of your Pi) - it should show a single photo from your pi camera.  Press f5 to refresh the page and get an updated view as you move something in front of camera
 
