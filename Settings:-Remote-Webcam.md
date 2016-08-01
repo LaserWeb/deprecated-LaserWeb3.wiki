@@ -22,7 +22,8 @@ Instructions:  [https://www.raspberrypi.org/documentation/configuration/camera.m
 
 * Run MJPG_Streamer 
 ``` 
-LD_LIBRARY_PATH=/home/pi/mjpg-streamer/mjpg-streamer-experimental /usr/local/bin/mjpg_streamer -i "input_raspicam.so -fps 15 -q 50 -x 640 -y 480" -o "output_http.so -p 8080 -w /usr/local/www" & ```
+LD_LIBRARY_PATH=/home/pi/mjpg-streamer/mjpg-streamer-experimental /usr/local/bin/mjpg_streamer -i "input_raspicam.so -fps 15 -q 50 -x 640 -y 480" -o "output_http.so -p 8080 -w /usr/local/www" & 
+```
 
 *  Test that MJPG_Streamer can display your Pi Camera:   
 
