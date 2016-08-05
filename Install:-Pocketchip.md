@@ -1,5 +1,7 @@
 ##USE PocketChip as LW3 Host
 
+Courtesy of Jon Bruno
+
 Open terminal
 
 ----Install SSH Support----
