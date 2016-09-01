@@ -4,7 +4,7 @@
 
 ## Install Instructions
 
-#********************Windows users please note: There is an new, easier way to install LaserWeb. Look at the Installing using NPM wiki page for instructions******************
+###********************Windows users please note: There is an new, easier way to install LaserWeb. Look at the Installing using NPM wiki page for instructions******************
 
 
 [![Windows Install Instructions](wiki/iconwindows.png)](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-Windows) [![Mac osX Install Instructions](wiki/iconmac.png)](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-MacOSX) [![Raspberry Pi Install Instructions](wiki/iconpi.png)](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-Raspberry-Pi-Image-Build) [![Linux Install Instructions](wiki/iconlinux.png)](https://github.com/openhardwarecoza/LaserWeb3/wiki/Install:-Linux)
