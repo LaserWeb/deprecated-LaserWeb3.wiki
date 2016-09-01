@@ -1,11 +1,12 @@
 #LaserWeb
 
 
+###Windows users please note: There is an new, easier way to install LaserWeb. Look at the "Install: Using NPM install to simplify the process" wiki page for instructions
+
 
 ## Install Instructions
 
 
-####Windows users please note: There is an new, easier way to install LaserWeb. Look at the "Install: Using NPM install to simplify the process" wiki page for instructions
 
 
 
