@@ -8,4 +8,4 @@ Usage -
 M221 S50 will set the laser power to 50%
 M221 S100 sets it back to 100%
 
-2. A new fire command. Send Fire 70 through the LaserWeb terminal and it will fire the laser at 70% Send Fire off and it will turn off the laser and return it to automatic mode. Great for positioning the laser.
+2. A new fire command. Send fire 70 ( make sure it is lowercase) through the LaserWeb terminal and it will fire the laser at 70% Send fire off and it will turn off the laser and return it to automatic mode. Great for positioning the laser.
