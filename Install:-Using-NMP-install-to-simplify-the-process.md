@@ -4,7 +4,7 @@ This has been tested with Windows 7 under emulation on a Mac. It has also been t
 
 ##Installation Procedure:
 
-1) Download node from https://nodejs.org/ I use the current version though the LTS version will work as well. Once finished the download appears as an .msi installer. Run it and you'll have node and npm.
+1) Download node from https://nodejs.org/ Use the current version though the LTS version will work as well. Once finished the download appears as an .msi installer. Run it and you'll have node and npm.
 
 2) Open the windows command prompt. This can be accessed by:
 
