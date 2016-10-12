@@ -15,4 +15,4 @@
 9.  Update LaserWeb to the version released on 12 October 2016 or newer
 10. In LaserWeb, set it to ESP8266, and connect to the IP of the ESP (Note, I will add an IP scanner soon. For now, check on your DHCP server which IP was dished out)
 
-[![Setting Up Wifi](wifibridge.gif)]
+![Setting Up Wifi](wifibridge.gif)
