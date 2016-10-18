@@ -1,30 +1,48 @@
-(note instructions written for Windows, but may equally well be used for other O/S)
+(Note: Although these instructions were written for Windows, they are general and should apply to other operating systems.)
 
 
-`1.`  Download and install Arduino IDE 1.6.x from https://www.arduino.cc/en/Main/Software
+`1.`  Download and install Arduino IDE 1.6.x for your operating system from https://www.arduino.cc/en/Main/Software
 
-`2.`  Install ESP8266 Arduino support https://github.com/esp8266/Arduino#installing-with-boards-manager
+`2.`  Install Arduino ESP8266 support using the Additional Boards Manager.
 
-`3.`  Install the following libraries:
+`2.1:` Start Arduino and open the Preferences window.
+
+`2.2:` In the Additional Board Manager URLs field, enter http://arduino.esp8266.com/stable/package_esp8266com_index.json. Multiple URLs can be added by separating them with commas.
+
+`2.3:` Open the Boards Manager from Tools > Board > Board Manager menu and install the ESP8266 platform. After installation, select the ESP8266 board from Tools > Board menu.
+
+`3.`  Download and install the following libraries:
 
 `3.1:`  WifiManager: https://github.com/tzapu/WiFiManager#install-through-library-manager
 
 `3.2:`  arduinoWebSockets: https://github.com/Links2004/arduinoWebSockets
 
-`4.` Replace the provided WifiManager.h file from the WifiManager library, with the new template from https://github.com/openhardwarecoza/LaserWeb3/blob/master/ESP8266%20Wifi%20Bridge/WiFiManager.h (For Emblaser/Darklylabs theme) 
+`4.` Download WiFiManager.h and websocketserver.ino from https://github.com/openhardwarecoza/LaserWeb3/tree/master/ESP8266%20Wifi%20Bridge
 
-`5.` Configure your ESP8266 for sketch upload (GIPOs pulled up and down accordingly, USB to serial connected, reset and ready for upload)
+`4.1:`  Open the WiFiManager library directory in the Arduino folder and replace the WifiManager.h file with the new WiFiManager.h file downloaded in Step 4.
 
-`6.`  Upload the Sketch https://github.com/openhardwarecoza/LaserWeb3/blob/master/ESP8266%20Wifi%20Bridge/websocketserver.ino/websocketserver.ino.ino
+`4.2:`  Open the websocketserver.ino.ino sketch downloaded in Step 4 in the Arduino app.
 
-`6.1`  Note after testing, please comment out https://github.com/openhardwarecoza/LaserWeb3/blob/master/ESP8266%20Wifi%20Bridge/websocketserver.ino/websocketserver.ino.ino#L126 - I delete the saved AP details on each reboot while testing to make sure the WifiManager starts. This is unwanted in general use, so comment out line 126 with // in front
+`5.` Prepare your ESP8266 for sketch upload.
 
-`7.`  Connect the TX of the ESP8266 to RX of the Smoothie, and RX of the ESP8266 to TX of the Smoothie. Power up the ESP and Smoothie
+![Preparing ESP8266](wifibridge.png)
 
-`8.`  Connect to the Emblaser2 AP to connect the ESP to your local Wifi, then switch back to your local wifi (Animation below shows the details)
+`5.1:`  Connect the ESP8266 to a USB to TTL serial adapter with a 3.3V pin as shown. Note: powering the ESP8266 with 5V will damage the ESP8266.  The USB to TTL serial adaptor may require installation of a driver to work.
 
-`9.`  Update LaserWeb to the version released on 12 October 2016 or newer
+`5.2:`  Connect the USB to TTL serial adapter to your computer and in the Arduino app, select the port the adaptor is connected to.
 
-`10.` In LaserWeb, set it to ESP8266, and connect to the IP of the ESP (Note, I will add an IP scanner soon. For now, check on your DHCP server which IP was dished out)
+`6.`  From the Arduino app, upload the websocketserver.ino.ino sketch to the ESP8266.
+
+`6.1`  Note: If required for testing, uncomment  https://github.com/openhardwarecoza/LaserWeb3/blob/master/ESP8266%20Wifi%20Bridge/websocketserver.ino/websocketserver.ino.ino#L116 - to delete the saved AP details on each reboot to make sure the WifiManager starts. This is unwanted in general use, so line 116 should be commented out with a // in front.
+
+`7.`  Disconnect the ESP8266 from the USB to TTL serial adapter. Connect power to the ESP8266.  Connect the TX pin on the ESP8266 to RX (pin 0.3) on the Smoothie, and the RX pin on the ESP8266 to TX (pin 0.2) on the Smoothie. Power up the ESP8266 and Smoothie.
+
+`8.`  On your computer, connect to the Emblaser2 WiFi access point and follow the instructions in the pop-up windows  to connect the ESP8266 to your local Wifi.
+
+`6.1`  Switch back to your local wifi (Animation below shows the details).
+
+`9.`  Update LaserWeb to the version released on 12 October 2016 or newer and start LaserWeb.
+
+`10.` In LaserWeb, select the connection as ESP8266, and connect to the IP assigned to the ESP8266 by the DHCP server on your router.  An IP scanner has been implemented to help identify the ESP8266 IP address.
 
 ![Setting Up Wifi](wifibridge.gif)
