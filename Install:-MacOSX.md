@@ -5,7 +5,7 @@
 1. Download and install Node.js version Node LTS from https://nodejs.org/en/download/
 2. Install Google Chrome if not already installed
 3. Download and install Git For OS X from https://git-scm.com/download/mac
-4. Upgrade your Smoothie based controller to the Master Branch build of the firmware.  This is NB - LaserWeb wont work with old builds, or the most recent edge build.
+4. Upgrade your Smoothie based controller to the firmware-cnc.bin from the Edge branch (rename to firmware.bin)
 5.  Uninstall old versions of node.js (version 0.12 etc) - we are going to need a clean install of Node 4 LTS
 
 
