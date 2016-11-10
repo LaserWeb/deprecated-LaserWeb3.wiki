@@ -1,7 +1,6 @@
-###September 2, 2016
-##Coming soon :
+###November, 2016
 
-+Wolfmanjm has added some new features to smoothieware that will be of great use to LaserWeb users. This version of the smoothie firmware has been put up for testing and should be merged into the edge branch within a few days.
++Wolfmanjm has added some new features to smoothieware that will be of great use to LaserWeb users. 
 
 1. You can now send a code through the LaserWeb terminal interface to adjust your power level on the fly. It is the M221 command.
 Usage -
