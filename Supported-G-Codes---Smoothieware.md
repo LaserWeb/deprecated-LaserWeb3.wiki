@@ -1,0 +1,1 @@
+[This link](http://smoothieware.org/supported-g-codes)will take you to the Smoothieware official list of supported G-codes. Helpful for debugging if you are trying to load an existing G-code file and are having issues.
