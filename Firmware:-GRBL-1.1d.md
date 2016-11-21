@@ -1,3 +1,5 @@
+GRBL v1.1 is still in Beta. You can find it here https://github.com/gnea/grbl/
+
 ### Starting LaserWeb
 
 Run 'node server-grbl.js'
