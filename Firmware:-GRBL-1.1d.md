@@ -7,8 +7,8 @@ Run 'node server-grbl.js'
 + $31=0    (min. S-value)
 + $32=1    (Laser Mode on)
 
-### Settings- GCODE
-The shown example GCODEs under Settings - GCode should not be blindly followed for Grbl. Please find your own settings.
+### Settings - GCODE
+The shown examples under Settings - GCode should not be blindly followed for Grbl. Please find your own settings.
 
 Often working example:
 + Start G-Code: $X and M3S0 (each on one line)
