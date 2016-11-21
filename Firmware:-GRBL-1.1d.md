@@ -18,5 +18,5 @@ Often working example:
 + Homing sequence: $H
 + End G-Code: M5S0
 + Travel Moves (mm/s): 30 (depending on your machine)
-+ LaserTest Power: S value (depending on your laser and usage)
++ LaserTest Power: S value for test shot (depending on your laser and usage)
 + LaserTest Duration: in ms (0 means permanent for toggle on/off)
