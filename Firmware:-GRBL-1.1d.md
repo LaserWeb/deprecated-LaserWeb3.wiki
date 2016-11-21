@@ -3,9 +3,9 @@
 Run 'node server-grbl.js'
 
 Configure new Laser Mode settings in Grbl 1.1:
-$30=1000 (max. PWM value)
-$31=0    (min. PWM value)
-$32=1    (Laser Mode on)
++ $30=1000 (max. PWM value)
++ $31=0    (min. PWM value)
++ $32=1    (Laser Mode on)
 
 ### Settings- GCODE
 The shown example GCODEs under Settings - GCode should not be blindly followed for Grbl. Please find your own settings.
