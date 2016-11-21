@@ -2,7 +2,7 @@
 
 Run 'node server-grbl.js'
 
-Configure new Laser Mode settings in Grbl 1.1:
+### Configure new Laser Mode settings in Grbl 1.1:
 + $30=1000 (max. S-value für Laser-PWM)
 + $31=0    (min. S-value)
 + $32=1    (Laser Mode on)
