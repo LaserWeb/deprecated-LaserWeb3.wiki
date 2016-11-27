@@ -5,7 +5,7 @@ GRBL v1.1 is still in Beta. You can find it here https://github.com/gnea/grbl/
 Run 'node server-grbl.js'
 
 ### Configure new Laser Mode settings in Grbl 1.1:
-+ $30=1000 (max. S-value für Laser-PWM)
++ $30=1000 (max. S-value for Laser-PWM)
 + $31=0    (min. S-value)
 + $32=1    (Laser Mode on)
 
