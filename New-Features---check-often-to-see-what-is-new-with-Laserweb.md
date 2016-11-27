@@ -9,6 +9,7 @@ Claudio Prezzi has added a bunch of new features:
 - Laser test fire button. Power and duration configurable in settings. 
 - Character counting protocoll for Grbl (faster & less jerky).
 - Improvements on Pause/Resume/Stop.
+
 Some of these features need latest GRBL v1.1d !!!
 
 ###September 8. 2016
