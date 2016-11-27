@@ -2,6 +2,15 @@
 
 This page will document the features to LaserWeb as they are added. Please check back often to see what is new.
 
+###November 27. 2016
+Claudio Prezzi has added a bunch of new features:
+- Zero axes independently by clicking on DRO label.
+- Overrides to change feed and laser power (spindle speed) while running job. Click up/down for 1% stepp, ctrl+click for 10% stepp. Click on label resets to 100%.
+- Laser test fire button. Power and duration configurable in settings. 
+- Character counting protocoll for Grbl (faster & less jerky).
+- Improvements on Pause/Resume/Stop.
+Some of these features need latest GRBL v1.1d !!!
+
 ###September 8. 2016
 Monte Krol has been busy fixing bugs. Check the commits log if you are interested in seeing what has been fixed.
 
