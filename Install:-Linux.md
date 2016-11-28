@@ -59,6 +59,8 @@ node server-grbl.js
 
 ### Setup Systemd to automatically start LaserWeb
 
+First you need to edit the file "laserweb3.service" and change the string "server-smoothie-grbl.js" to "server-smoothie.js" or "server-grbl.js" (corresponding to your controller).
+
 ```
 cp ~/LaserWeb3/laserweb3.service /etc/systemd/system/laserweb3.service
 sudo nano /etc/systemd/system/laserweb3.service (And fix the path the LaserWeb install)
