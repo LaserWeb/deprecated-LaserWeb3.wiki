@@ -28,5 +28,5 @@ This has been tested with Windows 7 under emulation on a Mac. It has also been t
     Type "cd node_modules\laserweb" (Do not type the quotes) and press Enter.
 
 7) Start LaserWeb3
-    Type "node server-smoothie.js" or "node server-grble.js" (do not type the quotes) depending which controller you are using and press Enter. LaserWeb3 should start.
+    Type "node server-smoothie.js" or "node server-grbl.js" (do not type the quotes) depending which controller you are using and press Enter. LaserWeb3 should start.
 
