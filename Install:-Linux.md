@@ -61,7 +61,7 @@ node server-grbl.js
 
 First you need to edit the file "laserweb3.service" and change the string "server-smoothie-grbl.js" to "server-smoothie.js" or "server-grbl.js" (corresponding to your controller).
 
-Then, install the service:
+Then install the service with
 
 ```
 cp ~/LaserWeb3/laserweb3.service /etc/systemd/system/laserweb3.service
