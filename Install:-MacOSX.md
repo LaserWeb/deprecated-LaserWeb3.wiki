@@ -2,7 +2,7 @@
 
 ###Prerequisites:
 
-1. Download and install Node.js version Node LTS from https://nodejs.org/en/download/
+1. Download and install Node.js 6 LTS from https://nodejs.org/en/download/
 2. Install Google Chrome if not already installed
 3. Download and install Git For OS X from https://git-scm.com/download/mac
 4. Upgrade your Smoothie based controller to the firmware-cnc.bin from the Edge branch (rename to firmware.bin)
