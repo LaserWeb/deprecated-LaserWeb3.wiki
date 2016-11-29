@@ -1,3 +1,5 @@
+# **Please use Grbl 1.1  - older versions are dangerous: pause etc doesn't turn off the laser!﻿**
+
 ### Starting LaserWeb
 
 Run 'node server-grbl.js'
