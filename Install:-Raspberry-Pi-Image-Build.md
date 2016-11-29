@@ -1,25 +1,17 @@
 Start from a clean Rasbian image, on a Raspberry Pi 2 or 3
 
-### Install Node version 4.x
+Install Node  6.x
 ```
-wget https://nodejs.org/dist/v4.4.5/node-v4.4.5-linux-armv6l.tar.gz
-tar -xvf node-v4.4.5-linux-armv6l.tar.gz
-cd node-v4.4.5-linux-armv6l
-sudo cp -R * /usr/local/
-```
+curl -sL https://deb.nodesource.com/setup_6.x | bash -
+apt-get install -y nodejs```
 
 ### Confirm you have the correct Node version
 ```
 npm -v
 ```
-
-     Should be at least 2.15.5
-
 ```
 node -v
 ```
-
-     Should be at least v4.4.5
 
 
 ### Install/update git
