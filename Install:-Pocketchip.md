@@ -43,8 +43,4 @@ sudo npm install
 ----Manually start LaserWeb----
 
 cd /home/chip/LaserWeb3
-node server-smoothie.js   
-or
-
-cd /home/chip/LaserWeb3
-node server-grbl.js   
+node server.js   
