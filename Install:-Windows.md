@@ -27,9 +27,9 @@ The software is now installed.
 
 1.	Start a windows command prompt by typing "cmd" in windows search 
 2.	In the command prompt window type "cd \laserweb3" at the command prompt 
-3.	In the command prompt window type "node server-smoothie.js"    or "node server-grbl.js" according to your controller.
+3.	In the command prompt window type "node server.js"
 
-Note:  Marlin not implemented yet!  Only Smoothie and Grbl
+Note:  Marlin not implemented yet!  Only Smoothie and Grbl. TinyG will be next.
 
 4.	Start Google Chrome 
 5.	At the top of the Chrome window type "localhost:8000" in the web address bar
