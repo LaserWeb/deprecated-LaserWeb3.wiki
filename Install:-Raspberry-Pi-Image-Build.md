@@ -34,14 +34,7 @@ npm install
 
 ```
 cd /home/pi/LaserWeb3
-node server-smoothie.js   
-```
-
-or
-
-```
-cd /home/pi/LaserWeb3
-node server-grbl.js   
+node server.js   
 ```
 
 
