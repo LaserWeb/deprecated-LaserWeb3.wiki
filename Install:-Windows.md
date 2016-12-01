@@ -6,7 +6,7 @@ On Windows 7 and above, please use the following instructions. We are assuming f
 
 ###Prerequisites:
 
-1. Uninstall old versions of node.js (version 0.12 etc) - we are going to need a clean install of Node 4 LTS
+1. Uninstall old versions of node.js (version 0.12 etc) - we are going to need a clean install of Node 6 LTS
 2. Download and install Node.js version Node 6.x LTS from https://nodejs.org/en/download/
 3. Install Google Chrome if not already installed
 4. Download and install Git For Windows from https://git-scm.com/download/win
@@ -19,7 +19,7 @@ On Windows 7 and above, please use the following instructions. We are assuming f
 2.  Type:  cd \
 3.  Type "git clone https://github.com/openhardwarecoza/LaserWeb3.git" 
 4.  Type "cd LaserWeb3" 
-5.  Type "npm install" (note we test on SerialPort v3.1.2 - if you have issues make sure that you use the same
+5.  Type "npm install" (note we test on SerialPort v4.0.6 - if you have issues make sure that you use the same)
 
 The software is now installed.
 
