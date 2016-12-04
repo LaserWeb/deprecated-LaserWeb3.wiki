@@ -17,6 +17,7 @@ Run 'node server.js'
 + $121=1000  (acceleration mm/s^2 in Y, depending on your system)
 + $130=400   (max. travel mm in X, depending on your system)
 + $131=300   (max. travel mm in Y, depending on your system)
+
 (see https://github.com/gnea/grbl/blob/edge/doc/markdown/settings.md for details)
 
 
