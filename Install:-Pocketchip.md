@@ -40,7 +40,7 @@ sudo apt-get install git
 
 ----Install G++/GCC compiler----
 ```
-sudo apt-get install build-essential
+sudo apt install build-essential
 ```
 
 ----Download LaserWeb----
