@@ -17,20 +17,20 @@ log in as user:chip  default password: chip
 ```
 cd /usr/src
 
-sudo wget https://nodejs.org/dist/v4.4.5/node-v4.4.5-linux-armv6l.tar.gz
+sudo wget https://nodejs.org/dist/v6.9.2/node-v6.9.2-linux-armv6l.tar.xz
 
-sudo tar -xvf node-v4.4.5-linux-armv6l.tar.gz
-cd node-v4.4.5-linux-armv6l
+sudo tar -xvf node-v6.9.2-linux-armv6l.tar.xz
+cd node-v6.9.2-linux-armv6l
 sudo cp -R * /usr/local/
 
 npm -v
 ```
-(should return at least 2.15.5)
+(should return at least 3.10.9)
 
 ```
 node -v
 ```
-(should return at least v4.4.5)
+(should return at least v6.9.2)
 
 ----Install git-----
 ```
@@ -40,7 +40,7 @@ sudo apt-get install git
 
 ----Install G++/GCC compiler----
 ```
-sudo apt install build-essential
+sudo apt-get install build-essential
 ```
 
 ----Download LaserWeb----
