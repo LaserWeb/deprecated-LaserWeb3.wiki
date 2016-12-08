@@ -55,7 +55,6 @@ Then install the service with
 
 ```
 cp ~/LaserWeb3/laserweb3.service /etc/systemd/system/laserweb3.service
-sudo nano /etc/systemd/system/laserweb3.service (And fix the path the LaserWeb install)
 sudo systemctl enable laserweb3.service
 sudo systemctl start laserweb3
 ```
