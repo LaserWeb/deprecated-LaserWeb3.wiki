@@ -25,12 +25,12 @@ sudo cp -R * /usr/local/
 
 npm -v
 ```
-(should return at least 3.10.9)
+(should return at least 2.15.11)
 
 ```
 node -v
 ```
-(should return at least v6.9.2)
+(should return at least v4.17.0)
 
 ----Install git-----
 ```
