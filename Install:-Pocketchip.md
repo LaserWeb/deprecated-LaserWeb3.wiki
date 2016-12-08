@@ -17,10 +17,10 @@ log in as user:chip  default password: chip
 ```
 cd /usr/src
 
-sudo wget https://nodejs.org/dist/v6.9.2/node-v6.9.2-linux-armv6l.tar.xz
+sudo wget https://nodejs.org/dist/v4.7.0/node-v4.7.0-linux-armv6l.tar.xz
 
-sudo tar -xvf node-v6.9.2-linux-armv6l.tar.xz
-cd node-v6.9.2-linux-armv6l
+sudo tar -xvf node-v4.7.0-linux-armv6l.tar.xz
+cd node-v4.7.0-linux-armv6l
 sudo cp -R * /usr/local/
 
 npm -v
