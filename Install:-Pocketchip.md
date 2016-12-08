@@ -30,7 +30,7 @@ npm -v
 ```
 node -v
 ```
-(should return at least v4.17.0)
+(should return at least v4.7.0)
 
 ----Install git-----
 ```
