@@ -38,9 +38,10 @@ sudo apt-get update
 sudo apt-get install git
 ```
 
-----Install G++/GCC compiler----
+----Install G++/GCC compiler/Python----
 ```
-sudo apt install build-essential
+sudo apt-get install build-essential
+sudo apt-get install python
 ```
 
 ----Download LaserWeb----
