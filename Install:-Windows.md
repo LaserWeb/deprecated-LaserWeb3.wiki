@@ -31,7 +31,7 @@ In the command prompt window type:
 Note: Marlin not implemented yet! Only Smoothie and Grbl. TinyG will be next.
 
     Start Google Chrome
-    At the top of the Chrome window type "localhost:8000" in the web address bar
+    Type "localhost:8000" in the address bar
 
 Note: Node.js will ask you to grant it access the first time you run the server
 
