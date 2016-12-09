@@ -6,7 +6,7 @@ In the vector program of your choice plan out the object you want to make. Think
 
 [[ai17.png]]
 
-
+Tip: Place a dot in the bottom left corner (if you allign to that location in LW) on each layer to help align them.
 
 ##The process is as follows:
 
