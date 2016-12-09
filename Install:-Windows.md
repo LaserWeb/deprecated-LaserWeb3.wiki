@@ -11,20 +11,23 @@ Prerequisites:
 - Upgrade your Smoothie based controller to the edge build of the firmware (firmware-cnc.bin). This is NB - LaserWeb wont work with old builds.
 
 ###LaserWeb install instructions:
-Start a windows command prompt by typing "cmd" in windows search
+Start a windows command prompt by typing "cmd" in windows search. Then:
+
     cd \
     git clone https://github.com/openhardwarecoza/LaserWeb3.git
     cd LaserWeb3
     npm install
+
 (note we test on SerialPort v4.0.6 - if you have issues make sure that you use the same)
 
 The software is now installed.
 
 ###To start the software:
+Start a windows command prompt by typing "cmd" in windows search.
+In the command prompt window type:
 
-    Start a windows command prompt by typing "cmd" in windows search
-    In the command prompt window type "cd \laserweb3" at the command prompt
-    In the command prompt window type "node server.js"
+    cd \laserweb3" at the command prompt
+    node server.js
 
 Note: Marlin not implemented yet! Only Smoothie and Grbl. TinyG will be next.
 
