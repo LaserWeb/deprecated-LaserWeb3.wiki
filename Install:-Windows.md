@@ -26,7 +26,7 @@ The software is now installed.
 Start a windows command prompt by typing "cmd" in windows search.
 In the command prompt window type:
 
-    cd \laserweb3" at the command prompt
+    cd \laserweb3
     node server.js
 
 Note: Marlin not implemented yet! Only Smoothie and Grbl. TinyG will be next.
