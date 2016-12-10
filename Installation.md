@@ -1,6 +1,6 @@
 Here you get instructions to install LaserWeb3 on different platforms.
 
-###Precautions:
+###Requirement:
 - LaserWeb needs Nodejs v6.x LTS to run:   
 Go to <https://nodejs.org/en/download> for download and installation instructions for your platform.
 - You need Git to download or update LaserWeb:  
