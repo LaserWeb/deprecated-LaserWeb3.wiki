@@ -1,7 +1,6 @@
 _Here you get instructions to install LaserWeb3 on different platforms._
 
-###General
-LaserWeb consists of two parts:
+###LaserWeb consists of two parts:
 - Backend: A node-server which serves the webpage for LaserWeb and is a bridge for frontend to USB (serial) connection.
 - Frontend: A web-application which should be opened in Chrome browser (or Chromium).
 
