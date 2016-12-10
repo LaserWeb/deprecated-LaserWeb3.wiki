@@ -1,6 +1,11 @@
-Here you get instructions to install LaserWeb3 on different platforms.
+_Here you get instructions to install LaserWeb3 on different platforms._
 
-###Requirement:
+###General
+LaserWeb consists of two parts:
+- Backend: A node-server which serves the webpage for LaserWeb and is a bridge for frontend to USB (serial) connection.
+- Frontend: A web-application which should be opened in Chrome browser (or Chromium).
+
+###Requirement
 - LaserWeb needs Nodejs v6.x LTS to run:   
 Go to <https://nodejs.org/en/download> for download and installation instructions for your platform.
 - You need Git to download or update LaserWeb:  
@@ -13,3 +18,7 @@ Open a command window and enter the following commands:
     git clone https://github.com/LaserWeb/LaserWeb3.git
     cd LaserWeb3
     npm install
+
+###Update LaserWeb
+
+    git pull
