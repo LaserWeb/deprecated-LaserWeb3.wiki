@@ -22,8 +22,8 @@ The software is now installed.
 ###To start the software:
 
 1.	Open Terminal app 
-2.	In the command prompt window type `cd laserweb3` at the command prompt
-3.	In the command prompt window type `node server.js`
+2.	Type `cd laserweb3`
+3.	Type `node server.js`
 
 Note:  Marlin not implemented yet!  Only Smoothie and Grbl. TinyG will be next.
 
