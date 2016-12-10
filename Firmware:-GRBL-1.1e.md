@@ -38,7 +38,7 @@ Mostly working settings:
     Laser Off Command:   empty
     PWM max S value:     1000 (depending on $30 setting of Grbl)
     Homing sequence:     $H
-    End G-Code:          M5S0 and G0X0Y0 (ech on one line)
+    End G-Code:          M5S0 and G0X0Y0 (each on one line)
     Travel Moves (mm/s): 30 (depending on your machine)
     LaserTest Power:     S value for test shot (depending on your laser and usage)
     LaserTest Duration:  duration in ms (or 0 for manual toggle on/off)
