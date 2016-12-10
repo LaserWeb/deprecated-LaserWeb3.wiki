@@ -20,15 +20,15 @@ Open a command window and enter the following commands:
     npm install
     node server.js
 
-If you get errors on ´npm install´ or `node server.js` you could try `npm install serialport`. If you are on linux, you could also try `apt-get install build-essentials` and then again `npm install`. If that still doesn't work, open an issue.
+If you get errors on `npm install` or `node server.js` you could try `npm install serialport`. If you are on linux, you could also try `apt-get install build-essentials` and then again `npm install`. If that still doesn't work, open an issue.
 
 ###Update LaserWeb
 
     git pull
 
 ###Start the server
-Navigate to the folder, where LaserWeb is installed and type 
-    cd \
+Navigate to the folder, where LaserWeb is installed and type:
+
     node server.js
 
 ###Run LaserWeb
