@@ -15,18 +15,21 @@ Go to <https://www.google.com/chrome/browser/desktop/index.html> for download an
 ###Install LaserWeb3
 Open a command window and enter the following commands:
 
-    cd \
     git clone https://github.com/LaserWeb/LaserWeb3.git
     cd LaserWeb3
     npm install
-If you get errors after ´npm install´ you could try `npm install serialport`. If this also doesn't work, try `npm install build-essentials` and then again `npm install`. If that still doesn't work, open an issue.
+    node server.js
+
+If you get errors on ´npm install´ or `node server.js` you could try `npm install serialport`. If this also doesn't work, try `npm install build-essentials` and then again `npm install`. If that still doesn't work, open an issue.
 
 ###Update LaserWeb
 
     git pull
 
 ###Start the server
-Navigate to the folder, where LaserWeb is installed and type `node server.js`
+Navigate to the folder, where LaserWeb is installed and type 
+    cd \
+    node server.js
 
 ###Run LaserWeb
 Open Chrome (or Chromium) and navigate to the address `localhost:8000`
