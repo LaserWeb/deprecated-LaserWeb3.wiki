@@ -36,3 +36,7 @@ Note: Marlin not implemented yet! Only Smoothie and Grbl. TinyG will be next.
 Note: Node.js will ask you to grant it access the first time you run the server
 
 You should now see the software in the Chrome browser window.
+
+###Tip: 
+_Place a shortcut to the file `start-lw3.cmd` to your desktop to start server and browser with one doubleclick._
+
