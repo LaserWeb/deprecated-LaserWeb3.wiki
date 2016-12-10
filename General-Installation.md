@@ -2,7 +2,7 @@ _Here you get instructions to install LaserWeb3 on different platforms._
 
 ###LaserWeb consists of two parts:
 - Backend: A node-server which serves the webpage for LaserWeb and is a bridge for frontend to USB (serial) communication.
-- Frontend: The LaserWeb web-application which should be opened in Chrome browser (or Chromium).
+- Frontend: The LaserWeb web-application which should be opened in Google Chrome (or Chromium) browser.
 
 ###Requirement
 - LaserWeb needs Nodejs v6.x LTS to run:   
