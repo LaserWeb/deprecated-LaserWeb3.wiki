@@ -1,1 +1,1 @@
-# **Please use Grbl 1.1  - older versions are not supported and blocked!﻿**
+## **Please use Grbl 1.1e - older versions are blocked (not supported)!﻿**
