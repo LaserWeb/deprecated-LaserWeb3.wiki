@@ -7,11 +7,11 @@ LaserWeb consists of two parts:
 
 ###Requirement
 - LaserWeb needs Nodejs v6.x LTS to run:   
-Go to <https://nodejs.org/en/download> for download and installation instructions for your platform.
+Go to <https://nodejs.org/en/download> for download and install instructions for your platform.
 - You need Git to download or update LaserWeb:  
-Go to <https://git-scm.com/download> for download an installation instructions for your platform.
+Go to <https://git-scm.com/download> for download an install instructions for your platform.
 - You should have Google Chrome (or Chromium) browser to run LaserWeb:  
-Got to <https://www.google.com/chrome/browser/desktop/index.html> for download and installation instructions for your platform.
+Go to <https://www.google.com/chrome/browser/desktop/index.html> for download and install instructions for your platform.
 
 ###Install LaserWeb3
 Open a command window and enter the following commands:
@@ -20,11 +20,15 @@ Open a command window and enter the following commands:
     git clone https://github.com/LaserWeb/LaserWeb3.git
     cd LaserWeb3
     npm install
+If you get errors after ´npm install´ you could try `npm install serialport`. If this also doesn't work, try `npm install build-essentials` and then again `npm install`. If that still doesn't work, open an issue.
 
 ###Update LaserWeb
 
     git pull
 
+###Start the server
+Navigate to the folder, where LaserWeb is installed and type `node server.js`
+
 ###Run LaserWeb
-Navigate to the folder, where LaserWeb is installed and type:
-`node server.js`
+Open Chrome (or Chromium) and navigate to the address `localhost:8000`
+You should now see the LaserWeb application.
