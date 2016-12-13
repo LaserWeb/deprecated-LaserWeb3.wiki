@@ -17,7 +17,9 @@ Start a windows command prompt by typing "cmd" in windows search. Then:
     cd LaserWeb3
     npm install
 
-(note we test on SerialPort v4.0.6 - if you have issues make sure that you use the same)
+If you get errors on `npm install` you could try `npm install serialport`. If done, try `npm install` again. If it still doesn't work, open an issue.
+
+(Note: We test on SerialPort v4.0.6 - if you have issues make sure that you use the same)
 
 The software is now installed.
 
