@@ -1,8 +1,10 @@
-##USE 9$ CHIP from www.getchip.com as LW3 Server
-
 _Courtesy of Claudio Prezzi_
 
-Connect to chip via SSH and log in as user:`chip` (default password: `chip`).
+##Use CHIP as a LaserWeb server and USB serial gateway
+CHIP is a 9$ Linux mini computer (1/2 the size of a Rapberry Pi) with integrated WiFi, Bluetooth and USB host. You can get it from www.getchip.com.
+
+###Getting started
+Connect to chip via SSH and log in as user:`chip` (default password: `chip`) or use local console / teminal window.
 
 ###Install Node v6.x LTS
 _See: https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions for details._
