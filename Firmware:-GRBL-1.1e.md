@@ -1,5 +1,5 @@
 ### Update your Firmware!
-GRBL v1.1e is mandatory and can be found here: <https://github.com/gnea/grbl>.
+GRBL v1.1e is mandatory and can be found here: <https://github.com/gnea/grbl/releases>.
 
 ### Start the backend
 
