@@ -3,10 +3,10 @@
 On Windows 7 and above, please use the following instructions. We are assuming from a vanilla Windows installation so your mileage may vary depending on things you already have installed. If you find conflicts, please let us know via a GitHub Issue
 Prerequisites:
 - Uninstall old versions of node.js (version 0.12 etc) - we are going to need a clean install of Node 6 LTS
-- Download and install Node.js version Node 6.x LTS from https://nodejs.org/en/download/
+- Download and install **Node 6.x LTS** from https://nodejs.org/en/download/
 - Install Google Chrome if not already installed
-- Download and install Git For Windows from https://git-scm.com/download/win
-- Upgrade your Smoothie based controller to the edge build of the firmware (firmware-cnc.bin)
+- Download and install **Git** for Windows from https://git-scm.com/download/win
+- Upgrade your Smoothie based controller to the edge build of the firmware (firmware-cnc.bin)  
   or GRBL based controller to [version 1.1e](https://github.com/gnea/grbl). LaserWeb wont work with old builds.
 
 ###LaserWeb install instructions:
