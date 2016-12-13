@@ -10,7 +10,7 @@ Connect to chip via SSH and log in as user:`chip` (default password: `chip`) or 
 _See: https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions for details._
 ```
 sudo apt-get update
-curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
+curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
 
@@ -19,7 +19,7 @@ sudo apt-get install -y nodejs
 npm -v
 node -v
 ```
-Versions should be: npm >= 3.10.9 | node >= v6.9.2.
+Versions should be: npm >= 2.15.11 | node >= v4.7.0
 
 
 ###Install Build-Tools
