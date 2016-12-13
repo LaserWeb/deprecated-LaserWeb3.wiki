@@ -37,6 +37,7 @@ sudo apt-get install git
 cd /home/chip
 git clone https://github.com/LaserWeb/LaserWeb3.git
 cd LaserWeb3
+sudo npm install serialport --build-from-source
 sudo npm install
 ```
 
