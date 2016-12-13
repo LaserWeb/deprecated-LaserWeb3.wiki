@@ -6,7 +6,7 @@ CHIP is a 9$ Linux mini computer (1/2 the size of a Rapberry Pi) with integrated
 ###Getting started
 Connect to chip via SSH and log in as user:`chip` (default password: `chip`) or use local console / teminal window.
 
-###Install Node v6.x LTS
+###Install Node v4.x LTS
 _See: https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions for details._
 ```
 sudo apt-get update
