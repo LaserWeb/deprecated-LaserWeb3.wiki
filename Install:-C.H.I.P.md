@@ -4,7 +4,7 @@ _Courtesy of Claudio Prezzi_
 
 Connect to chip via SSH and log in as user:`chip` (default password: `chip`).
 
-###Install **Node v6.x LTS**
+###Install Node v6.x LTS
 _See: https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions for details._
 ```
 sudo apt-get update
@@ -12,7 +12,7 @@ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
 
-###Check versions
+###Check Versions
 ```
 npm -v
 node -v
@@ -20,7 +20,7 @@ node -v
 Versions should be: npm >= 3.10.9 | node >= v6.9.2.
 
 
-###Install**Build-Essentials**
+###Install Build-Tools
 ```
 sudo apt-get install -y build-essential
 ```
@@ -28,11 +28,6 @@ sudo apt-get install -y build-essential
 ###Install Git
 ```
 sudo apt-get install git
-```
-
-###Install Python
-```
-sudo apt-get install python
 ```
 
 ###Install LaserWeb3
