@@ -7,7 +7,7 @@ Prerequisites:
 - Install Google Chrome if not already installed
 - Download and install **Git** for Windows from https://git-scm.com/download/win
 - Upgrade your Smoothie based controller to the edge build of the firmware (firmware-cnc.bin)  
-  or GRBL based controller to [version 1.1e](https://github.com/gnea/grbl). LaserWeb wont work with old builds.
+  or GRBL based controller to [version 1.1e](https://github.com/gnea/grbl/releases). LaserWeb wont work with old builds.
 
 ###LaserWeb install instructions:
 Start a windows command prompt by typing "cmd" in windows search. Then:
