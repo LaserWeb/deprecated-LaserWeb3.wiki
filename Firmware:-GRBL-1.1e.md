@@ -26,7 +26,7 @@ Send the following commands:
     $131=300   ;max. travel mm in Y, depending on your system
     $$         ;to check the actual settings
 
-(see <https://github.com/gnea/grbl/doc/markdown/settings.md> for more details)
+(see <https://github.com/gnea/grbl/blob/master/doc/markdown/settings.md> for more details)
 
 ### Configure LaserWeb
 The shown examples under `Settings` `GCode` should not be blindly followed for Grbl. Please find your own settings.
