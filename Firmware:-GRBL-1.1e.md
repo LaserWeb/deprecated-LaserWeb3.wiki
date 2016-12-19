@@ -1,5 +1,11 @@
 ### Update your Firmware!
-GRBL v1.1e is mandatory and can be found here: <https://github.com/gnea/grbl/releases>.
+GRBL v1.1e is mandatory and can be found here: <https://github.com/gnea/grbl/releases>.  
+For flashing Grbl with the Arduino IDE (recommended) goto: <https://github.com/gnea/grbl/wiki/Compiling-Grbl>.
+
+If your machine has homing switches, you probably need to change some settings in config.h and recompile Grbl.  
+For details on homing cycle see:
+* <https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#22---homing-cycle-boolean>
+* <https://github.com/gnea/grbl/wiki/Frequently-Asked-Questions#why-is-grbl-in-all-negative-coordinates-after-homing-or-it-so-annoying-and-not-what-im-used-to>
 
 ### Start the backend
 
