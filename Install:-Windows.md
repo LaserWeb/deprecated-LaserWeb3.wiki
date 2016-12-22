@@ -30,7 +30,7 @@ In the command prompt window type:
     cd \laserweb3
     node server.js
 
-Note: Marlin not implemented yet! Only Smoothie and Grbl. TinyG will be next.
+Note: Marlin not implemented yet! Only Smoothie, Grbl and TinyG.
 
     Start Google Chrome
     Type "localhost:8000" in the address bar
