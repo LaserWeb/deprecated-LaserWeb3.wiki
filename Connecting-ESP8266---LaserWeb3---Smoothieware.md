@@ -11,13 +11,13 @@
 
 `3.2:`  arduinoWebSockets: https://github.com/Links2004/arduinoWebSockets
 
-`4.` Replace the provided WifiManager.h file from the WifiManager library, with the new template from https://github.com/openhardwarecoza/LaserWeb3/blob/master/ESP8266%20Wifi%20Bridge/WiFiManager.h (For Emblaser/Darklylabs theme) 
+`4.` Replace the provided WifiManager.h file from the WifiManager library, with the new template from https://github.com/LaserWeb/LaserWeb3-ESP8266/blob/master/WiFiManager.h (For Emblaser/Darklylabs theme) 
 
 `5.` Configure your ESP8266 for sketch upload (GIPOs pulled up and down accordingly, USB to serial connected, reset and ready for upload)
 
-`6.`  Upload the Sketch https://github.com/openhardwarecoza/LaserWeb3/blob/master/ESP8266%20Wifi%20Bridge/websocketserver.ino/websocketserver.ino.ino
+`6.`  Upload the Sketch https://github.com/LaserWeb/LaserWeb3-ESP8266/blob/master/websocketserver.ino/websocketserver.ino.ino
 
-`6.1`  Note after testing, please comment out https://github.com/openhardwarecoza/LaserWeb3/blob/master/ESP8266%20Wifi%20Bridge/websocketserver.ino/websocketserver.ino.ino#L126 - I delete the saved AP details on each reboot while testing to make sure the WifiManager starts. This is unwanted in general use, so comment out line 126 with // in front
+`6.1`  Note after testing, please comment out https://github.com/LaserWeb/LaserWeb3-ESP8266/blob/master/websocketserver.ino/websocketserver.ino.ino#L126 - I delete the saved AP details on each reboot while testing to make sure the WifiManager starts. This is unwanted in general use, so comment out line 126 with // in front
 
 `7.`  Connect the TX of the ESP8266 to RX of the Smoothie, and RX of the ESP8266 to TX of the Smoothie. Power up the ESP and Smoothie
 
