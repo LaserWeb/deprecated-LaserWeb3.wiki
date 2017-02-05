@@ -20,7 +20,7 @@ Open a command window and enter the following commands:
     npm install
     node server.js
 
-If you get errors on `npm install` or `node server.js` you could try `npm install serialport`. If you are on linux, go to https://nodejs.org/en/download/package-manager/ and follow the instructions for your platform. If done, try `npm install` again. If it still doesn't work, open an issue.
+If you get errors on `npm install` or `node server.js` you could try `npm install serialport`. If you are on linux, go to https://nodejs.org/en/download/package-manager/ and follow the instructions for your platform. If done, try `npm install` again. If it still doesn't work, ask for support on our G+ community (https://plus.google.com/u/0/communities/115879488566665599508).
 
 ###Update LaserWeb
 
