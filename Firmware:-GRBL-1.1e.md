@@ -39,7 +39,7 @@ The shown examples under `Settings` `GCode` should not be blindly followed for G
 
 Mostly working settings:
 
-    Start G-Code:        $X and M3S0 (each on one line)
+    Start G-Code:        $X and M4S0 (each on one line) (nb enable laser mode in grbl config else m04 doesnt work) 
     Laser On Command:    empty
     Laser Off Command:   empty
     PWM max S value:     1000 (depending on $30 setting of Grbl)
