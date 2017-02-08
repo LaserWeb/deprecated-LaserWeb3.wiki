@@ -1,5 +1,5 @@
 ### Update your Firmware!
-GRBL v1.1e is mandatory and can be found here: <https://github.com/gnea/grbl/releases>.  
+GRBL v1.1e (and later) is mandatory and can be found here: <https://github.com/gnea/grbl/releases>.  
 For flashing Grbl with the Arduino IDE (recommended) goto: <https://github.com/gnea/grbl/wiki/Compiling-Grbl>.
 
 If your machine has homing switches, you probably need to change some settings in config.h and recompile Grbl.  
