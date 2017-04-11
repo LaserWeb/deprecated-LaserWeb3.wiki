@@ -1,6 +1,6 @@
 Start from a clean Rasbian image, on a Raspberry Pi 2 or 3
 
-Install Node  6.x
+### Install Node  6.x
 ```
 curl -sL https://deb.nodesource.com/setup_6.x | bash -
 apt-get install -y nodejs
@@ -10,10 +10,11 @@ apt-get install -y nodejs
 ```
 npm -v
 ```
+NPM version should be >= 3.10.10
 ```
 node -v
 ```
-
+NodeJS version should be >= 6.9.4
 
 ### Install/update git
 
@@ -40,18 +41,15 @@ node server.js
 
 
 ### Setup Systemd to automatically start LaserWeb
-
 ```
 cp /home/pi/LaserWeb3/laserweb3.service /etc/systemd/system/laserweb3.service
 sudo systemctl enable laserweb3.service
 sudo systemctl start laserweb3
 ```
-
 You can check the status of LaserWeb with
 ```
 sudo systemctl status laserweb3
 ```
-
 You can restart LaserWeb with
 ```
 sudo systemctl restart laserweb3
