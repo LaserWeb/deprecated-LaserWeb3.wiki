@@ -32,7 +32,7 @@ cd LaserWeb3
 npm install
 ```
 
-### Manually start LaserWeb
+### Manually start the server
 
 ```
 cd /home/pi/LaserWeb3
@@ -50,7 +50,8 @@ node server.js
 
 You should see a green message "Server connected" in the log area (bottom right)
 
-### Setup Systemd to automatically start LaserWeb
+### Setup Systemd to automatically start the server
+Open laserweb3.service in a text editor and check/correct the path for node.
 ```
 cp /home/pi/LaserWeb3/laserweb3.service /etc/systemd/system/laserweb3.service
 sudo systemctl enable laserweb3.service
