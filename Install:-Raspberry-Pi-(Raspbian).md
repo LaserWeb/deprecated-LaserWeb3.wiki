@@ -51,7 +51,9 @@ node server.js
 You should see a green message "Server connected" in the log area (bottom right)
 
 ### Setup Systemd to automatically start the server
-Open laserweb3.service in a text editor and check/correct the path for node.
+Open laserweb3.service in a text editor and correct the path for node according to your system.
+(Probably `/usr/bin/node` instead of `/usr/local/bin/node`).
+
 ```
 cp /home/pi/LaserWeb3/laserweb3.service /etc/systemd/system/laserweb3.service
 sudo systemctl enable laserweb3.service
